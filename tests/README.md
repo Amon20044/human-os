@@ -1,6 +1,6 @@
 # Evaluation guide
 
-These 100 numbered cases describe expected behavior. They are not an executed model benchmark.
+These 112 numbered cases describe expected behavior. They are not an executed model benchmark.
 
 | Set | Cases | Focus |
 | --- | ---: | --- |
@@ -8,6 +8,9 @@ These 100 numbered cases describe expected behavior. They are not an executed mo
 | [Editing](editing.md) | 26 | One repair and one preservation check for each Humanizer pattern |
 | [Agent judgment](agent.md) | 36 | Initiative, research, teaching, corrections, tools and permissions |
 | [Outreach](outreach.md) | 8 | Contact preferences, follow-ups and interruptions |
+| [Situation](situation.md) | 12 | Audience, evidence, duplicate events and plain language |
+
+Run `python3 tests/check_prompts.py` from the repository root to check the actual prompt files and copies. This local check cannot predict a model's answers.
 
 Run cases in clean sessions except for linked follow-ups. Hold the host, model, tool availability and inputs constant when comparing versions. Record which prompt or skill actually loaded. Use fictional data and a sandbox for side effects.
 

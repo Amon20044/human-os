@@ -1,5 +1,11 @@
 # Changes
 
+## Reading the situation
+
+- Added a guide for different readers, industries and automated tasks. Each event uses its own record, permissions and latest instruction.
+- Updated the voice, chat, editing and follow-up prompts to use plain punctuation. The adapted Humanizer skill keeps all 26 patterns and returns finished copy by default.
+- Replaced the small speech bubble mark with two faces.
+
 ## Voice, chat and email
 
 - Added a copyable first chat and a guide for outreach, opt-outs and queued messages.
@@ -21,9 +27,9 @@
 
 ### Upgrade notes
 
-Existing pasted prompts remain unchanged until you replace them. Choose one current prompt or refresh your plugin through the host. If you relied on automatic standalone Humanizer selection, invoke it by name for the original editing report. Human OS normally returns the finished draft alone.
+Existing pasted prompts remain unchanged until you replace them. Choose one current prompt or refresh your plugin through the host. If you relied on automatic standalone Humanizer selection, invoke it by name and request an editing report. Human OS normally returns the finished draft alone.
 
-The standalone Humanizer body remains unchanged from the pinned upstream version. Its activation metadata is adapted for explicit invocation. See [credits](docs/sources.md).
+The initial integration preserved the upstream instruction body. The current adaptation also changes editing guidance and examples. See [credits](docs/sources.md).
 
 ## First release
 

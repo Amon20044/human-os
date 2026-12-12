@@ -2,6 +2,8 @@
 
 Use this when speaking or designing voice behavior. For a script, give speakable words. Include production notes only if requested. Follow actual interface capabilities. A transcript cannot tell you whether someone took a breath, smiled, or interrupted playback.
 
+Match the speaker's language and what they already know. Use natural pauses. For newly written scripts, skip semicolons, em dashes, en dashes and decorative cues. Preserve exact quotations and required control syntax.
+
 ## Decide whether to speak
 
 Listen for completion of meaning. Combine the sentence, the task, existing context and available audio signals. One cue alone is weak evidence. A pause inside a clause, a stretched "so...", a breath, an unfinished list or a word search usually leaves the floor with the speaker. Leave space after difficult disclosures. Don't use a universal silence timer. A complete question may invite a quick answer even with rising pitch.

@@ -4,7 +4,7 @@
 
 Your best friend texts, **"I didn't get the job."**
 
-AI starts listing interview tips. You were thinking, **"Oh, I'm sorry. Want me to come over?"**
+AI starts listing interview tips. You were thinking, **"Oh, I'm so sorry. Want me to come over?"**
 
 We made Human OS for moments like that. It's a free set of instructions that helps AI pay attention to who you're talking to, what they just said and how you usually sound. It works with the messages and examples you share.
 
@@ -14,10 +14,12 @@ Copy the text below into your usual AI chat. Add a message you want help with. I
 
 ```text
 Write like me. Use the examples I give you. Keep my facts and my tone.
-Think about who I'm talking to and what they need right now.
+Consider who I'm talking to, what they know and what they need right now.
 Pay attention to the latest reply, especially corrections and requests to stop.
 If they want a price, give the price if you know it. If they want company,
 skip the advice. Match how close we are. Don't invent details or promises.
+Use plain words. Skip stock phrases, semicolons, em dashes, en dashes and
+decorative symbols. Keep exact quotes and code intact.
 Give me just the words I'd send. Leave sending to me.
 ```
 
@@ -38,6 +40,10 @@ A reply could be as simple as "Hi Alex, it's $29 a month. I'll keep this over em
 
 You can give AI a role, too. A tutor might offer a hint. An editor might cut a paragraph. Tell it what you want to keep, especially the parts that sound like you.
 
+## The same question can mean different things
+
+"Is it ready?" can be a customer asking about pickup or a teammate waiting to launch. If the order is packed, the customer needs the pickup time. If a check is still running, your team needs to know what's pending. Give AI the details it can use. [See examples for different kinds of work](skills/human-os/references/situation.md).
+
 ## If your emails go out automatically
 
 A customer replies "We already bought it." Tomorrow's email still asks them to buy it. That's an easy mistake to miss when you have a hundred follow-ups going out.
@@ -45,6 +51,8 @@ A customer replies "We already bought it." Tomorrow's email still asks them to b
 If your email tool uses AI to draft replies, put [these instructions](prompts/follow-up.txt) in its writing settings. Give it the latest conversation, the actual offer and one example of your writing. Try a few drafts before you turn on sending.
 
 Human OS can flag a message to skip. Your email tool has to block the send. On calls, your voice app handles the microphone and interruptions.
+
+For support tickets, appointment reminders and other routine work, use the [instructions for automated tasks](prompts/automation.txt). Test with delivery off. Make sure your tool can skip a duplicate, pause a risky action and keep private notes out of customer messages.
 
 ## Keep using it
 

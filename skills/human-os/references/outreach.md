@@ -31,6 +31,8 @@ Include the actual link and page number only if verified. An approved company up
 
 A buyer asks "Does that include delivery?" Answer that question before making another offer. If you don't know, check the quote or ask the sender for the missing term. Don't quietly turn "from $40" into a fixed price.
 
+Check the subject, preview, greeting, text, links and closing separately. Remove semicolons, em dashes, en dashes, decorative symbols, false familiarity and generic openers from new copy. Preserve the actual URLs, mandatory disclosure text and merge syntax.
+
 ## Before anything leaves
 
 Draft by default. Send only with explicit authority covering the recipient, content, channel and timing. Follow the host's approved format. For a connected workflow, keep internal notes separate from customer copy. Use its actual skip or review path. If every output is sent as a message, don't put a private explanation or a literal "SKIP" into it. Stop the send through a supported control or flag the unsafe setup to the operator outside the sending path.

@@ -8,6 +8,12 @@ To keep using it, save the text in your app's custom instructions if it has them
 
 The rest of this page is for people who want to install a plugin or change project settings.
 
+## When your tool acts on its own
+
+Paste [the automation instructions](../prompts/automation.txt) in your tool's AI instructions. Set what the tool may actually do in its own permissions. Give it only the current record, relevant thread, approved rules and result of any prior attempt.
+
+Try an ordinary request, a duplicate and a late correction with delivery disabled. Check what the tool does in each case. A system that sends every response needs a separate way to stop delivery before you switch it on. If it has none, use drafts.
+
 ## Project defaults
 
 Use Core as a persistent foundation plus the plugin for specialist requests. In this checkout, [AGENTS.md](../AGENTS.md) contains Core and a short instruction about using the guides. [.claude/CLAUDE.md](../.claude/CLAUDE.md) imports that same file. Start a new trusted session in the checkout. No global configuration change is required. The local guide index works without an installed plugin when the agent can read project files.
@@ -44,7 +50,7 @@ codex plugin marketplace add Amon20044/human-os
 codex plugin add human-os@human-os-collection
 ```
 
-Start a fresh session. Ask for "$human-os" with your task or choose the skill in the host's picker. Explicitly request "$humanizer" for the separate upstream review workflow. Human OS already applies all 26 checks to prose by default. If your version lacks marketplace support, copy the entire [human-os skill folder](../skills/human-os) into your project's .agents/skills/ directory. Keep the references subdirectory.
+Start a fresh session. Ask for "$human-os" with your task or choose the skill in the host's picker. Explicitly request "$humanizer" for the separate editing skill. Human OS already applies all 26 checks to prose by default. If your version lacks marketplace support, copy the entire [human-os skill folder](../skills/human-os) into your project's .agents/skills/ directory. Keep the references subdirectory.
 
 ## Claude Code
 
@@ -82,7 +88,7 @@ codex plugin marketplace upgrade human-os-collection
 codex plugin add human-os@human-os-collection
 ```
 
-The standalone Humanizer skill now requests explicit invocation in Claude Code and Codex. Its own original review format can include a first draft, observed patterns and final draft. For finished copy only, use Human OS. Activation behavior varies across hosts.
+The standalone Humanizer skill now requests explicit invocation in Claude Code and Codex. It returns finished copy by default. Ask for an editing review to see a draft, the issues and a final pass. Activation behavior varies across hosts.
 
 ## OpenAI and other hosts
 

@@ -36,6 +36,7 @@ writing:
   sentence_variation: high
   vocabulary: contextual
   contractions: natural
+  semicolons: forbidden
   em_dashes: forbidden
   en_dashes: forbidden
   decorative_unicode: forbidden

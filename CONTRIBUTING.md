@@ -8,7 +8,7 @@ Start with a concrete failure and a fictional example. Show what a person needs 
 - [Quick](prompts/quick.txt) is an intentionally short alternative. It summarizes the foundation.
 - [Profile](profile.yaml) is the canonical set of style preferences. Keep the copies in [the skill folder](skills/human-os/profile.yaml) and Master aligned.
 - Topic guides live in [references](skills/human-os/references). Link every guide in the skill and include each in Master. See [extension instructions](docs/extend.md).
-- Preserve the pinned upstream Humanizer body and MIT notice. Document any version or integration changes in [sources](docs/sources.md).
+- Keep the Humanizer source link and MIT notice. Keep the adapted checks in sync across the skill and handbook. Document any version or integration changes in [sources](docs/sources.md).
 
 ## Before submitting
 
