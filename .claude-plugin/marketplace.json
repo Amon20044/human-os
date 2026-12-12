@@ -7,10 +7,11 @@
     {
       "name": "human-os",
       "source": "./",
-      "description": "Natural LLM replies, writing and editing that fit the reader, task and context."
+      "description": "Adapt replies, research, teaching, decisions and writing to the person and task.",
+      "version": "2.0.0"
     }
   ],
   "metadata": {
-    "description": "Two portable skills for natural communication and careful editing."
+    "description": "Human OS with integrated editing checks and the optional Humanizer review skill."
   }
 }

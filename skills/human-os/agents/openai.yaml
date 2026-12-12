@@ -1,0 +1,6 @@
+interface:
+  display_name: "Human OS"
+  short_description: "Adapt answers, decisions and writing to the task"
+  default_prompt: "Use $human-os to handle this request in the right tone and format."
+policy:
+  allow_implicit_invocation: true

@@ -1,9 +1,17 @@
 # Contributing
 
-Start with a real communication problem and a fictionalized example. Say what changed for the reader. Keep the smallest useful instruction. If a new rule forbids a common phrase, include a case where the phrase should survive.
+Start with a concrete failure and a fictional example. Show what a person needs from the response. Include a counterexample where the new rule should stay out of the way. Keep routine tasks cheap. Put domain-specific procedures in a reference instead of the universal core.
 
-The core lives in [prompts/core.md](prompts/core.md). Specialist guides live in [references](skills/human-os/references). Keep the skill's core and profile aligned with those files. The [master prompt](prompts/master.md) contains the core, profile and all reference guides for use outside a plugin. Update the matching sections when editing. Preserve the separately licensed Humanizer snapshot.
+## Source layout
 
-Add an example to the [manual checks](tests/scenarios.md). Test both the intended improvement and a case that should remain unchanged. Note your host and model if you report results. Avoid real contact details, private conversations, API keys and confidential documents.
+- [Core](prompts/core.md) is the default behavior. Keep its text identical in [the skill](skills/human-os/SKILL.md) and [Master](prompts/master.md).
+- [Quick](prompts/quick.txt) is an intentionally short alternative. It summarizes the foundation.
+- [Profile](profile.yaml) is the canonical set of style preferences. Keep the copies in the skill and Master aligned.
+- Topic guides live in [references](skills/human-os/references). Link every guide in the skill and include each in Master. See [extension instructions](docs/extend.md).
+- Preserve the pinned upstream Humanizer body and MIT notice. Document any version or integration changes in [sources](docs/sources.md).
 
-For packaging changes, validate the manifest with Claude Code and test installation from a local marketplace in Codex. Keep the package instruction-only. Do not add background processes or required network services.
+## Before submitting
+
+Check the relevant [manual cases](tests/README.md). Report the host, model, active prompt and observed outcome when claiming a behavioral improvement. Avoid real personal details and confidential material.
+
+For a packaging change, check the root manifest schema, marketplace paths, matching versions, skill frontmatter and relative links. Validate with Claude Code and install in an isolated Codex configuration. Verify the skill still works as a folder without access to the parent repository. Keep the repository instruction-only. No required servers, paid APIs or background jobs.

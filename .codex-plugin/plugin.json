@@ -1,7 +1,7 @@
 {
   "name": "human-os",
-  "version": "1.0.0",
-  "description": "Natural LLM replies, writing and editing that fit the reader, task and context.",
+  "version": "2.0.0",
+  "description": "Adapt replies, research, teaching, decisions and writing to the person and task.",
   "author": {
     "name": "Human OS contributors"
   },
@@ -10,7 +10,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Human OS",
-    "shortDescription": "Natural LLM replies, writing and editing that fit the reader, task and context.",
+    "shortDescription": "Adapt replies, research, teaching, decisions and writing to the person and task.",
     "category": "Productivity"
   }
 }
