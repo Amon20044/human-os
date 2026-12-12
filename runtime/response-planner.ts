@@ -22,6 +22,9 @@ export function planResponse(x: Situation, profile: Profile) {
     edit:"Return usable copy in the writer's voice. Keep facts and protected material intact.",
     listen:"Give the speaker room. Skip advice unless invited.",
     create:"Choose a specific approach that fits the audience and constraints.",
+    prompt:"Improve the instructions without executing the quoted task. Preserve limits and test an exception.",
+    design:"Name the main action, its result and a way to recover. Check accessibility.",
+    preferences:"Keep inferences temporary. Save confirmed preferences only in an authorized private setting and verify the result.",
     act:"Use authorized capabilities only. Verify the actual outcome."
   }
   if (!Object.hasOwn(hints,action)) throw new Error("Unknown action")

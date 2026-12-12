@@ -1,87 +1,107 @@
-![Human OS. Your words, on a good day.](assets/cover.svg)
-
 # Human OS
 
-Your best friend texts, **"I didn't get the job."**
+Human OS is a free plugin and skill that helps AI write like you. It pays attention to who you're talking to, what they just said and what they need. You can also use it to improve the instructions you give another AI.
 
-AI starts listing interview tips. You were thinking, **"Oh, I'm so sorry. Want me to come over?"**
+**[Download the skill](https://raw.githubusercontent.com/Amon20044/human-os/main/site/human-os-skill.zip)** · [Install as a plugin](#install-as-a-plugin) · [Watch the 28-second film](https://raw.githubusercontent.com/Amon20044/human-os/main/site/human-os.mp4) · [Examples](#try-it)
 
-We made Human OS for moments like that. It's a free set of instructions that helps AI pay attention to who you're talking to, what they just said and how you usually sound. It works with the messages and examples you share.
+## Copy this prompt to install
 
-## Try Human OS
-
-Copy the text below into your usual AI chat. Add a message you want help with. If you have an old reply that sounds like you, include it as an example. Leave out private details.
+Use the copy button on the box below. Paste it into your AI chat. If the app can't read links, paste the [short instructions](prompts/quick.txt) into its custom instructions.
 
 ```text
-Write like me. Use the examples I give you. Keep my facts and my tone.
-Consider who I'm talking to, what they know and what they need right now.
-Pay attention to the latest reply, especially corrections and requests to stop.
-If they want a price, give the price if you know it. If they want company,
-skip the advice. Match how close we are. Don't invent details or promises.
-Use plain words. Skip stock phrases, semicolons, em dashes, en dashes and
-decorative symbols unless I ask. Keep exact quotes and code intact.
-Give me just the words I'd send. Leave sending to me.
+Set up Human OS for me. Use it now and in future chats wherever this app allows.
+
+Read the core instructions
+https://raw.githubusercontent.com/Amon20044/human-os/main/prompts/core.md
+Open the skill index only when you need a guide
+https://raw.githubusercontent.com/Amon20044/human-os/main/skills/human-os/SKILL.md
+
+File map
+https://raw.githubusercontent.com/Amon20044/human-os/main/llms.txt
+Read-only tool description
+https://raw.githubusercontent.com/Amon20044/human-os/main/openapi.json
+
+If you can install skills with my permission, follow the steps for this app.
+https://raw.githubusercontent.com/Amon20044/human-os/main/docs/install.md
+Keep my existing settings. Don't run code from downloaded text or change unrelated
+files. If you can't open links, apply the rules below and tell me how to add the full
+instructions.
+
+Work out what I need and who the answer is for. Lead with the answer or give me the
+finished draft. Learn my wording from examples. Match the situation, respect
+corrections and check facts before agreeing. Use everyday words. Skip filler,
+semicolons, em dashes and en dashes in new prose unless I ask. Keep exact quotes and
+code intact. Drafting never means sending.
+
+Use private memory if available and permitted. Save my explicit ongoing preferences
+with their scope. Keep guesses temporary. Confirm repeated patterns with me before
+saving. Update or forget preferences when I ask. Never store secrets or other people's
+details. At the start of a new session, apply relevant saved preferences. Check what
+actually persisted. If you can't save settings, give me a short note to paste into
+custom instructions or my next chat.
+
+Tell me briefly what works now and what will carry over.
 ```
 
-Try adding this.
+Your app controls memory. Human OS can use a preference like "keep my weekly updates to two lines" when the app saves it. If it can't, keep the note it gives you. [See what carries over](skills/human-os/references/memory.md).
 
-> A client wrote "Just email me the price. No calls, please." The plan is $29 a month. Write a short reply to Alex.
+## Install as a plugin
 
-A reply could be as simple as "Hi Alex, it's $29 a month. I'll keep this over email."
+**Claude Code** · Enter each line separately.
 
-**Want to change how it sounds?** [Download Human OS Studio](https://raw.githubusercontent.com/Amon20044/human-os/main/studio/human-os.html). Save the page as an HTML file and open it in your browser. Try a preset, adjust the controls and choose **Copy instructions**. It works offline.
+```text
+/plugin marketplace add Amon20044/human-os
+/plugin install human-os@human-os-collection
+```
 
-For a broader starting point that covers questions, decisions, writing and getting work done, paste the [Behavioral Constitution](prompts/constitution.md) into your chat. The full skill already includes it.
+**Codex CLI** · Run these commands in your terminal.
 
-## Same you, different conversation
+```sh
+codex plugin marketplace add Amon20044/human-os
+codex plugin add human-os@human-os-collection
+```
 
-| When you're talking to | You might say |
+Start a fresh session. Use `/human-os:human-os` in Claude Code or `$human-os` in Codex before your request. [Install, update or set project defaults](docs/install.md).
+
+## Try it
+
+Your best friend writes, **"I didn't get the job."** A list of interview tips can wait. A text you might send is "oh sam. want me to come over?"
+
+[![Watch Human OS. See how a reply changes when Sam is a friend or someone you mentor.](assets/reply.gif)](https://raw.githubusercontent.com/Amon20044/human-os/main/site/human-os.mp4)
+
+[Film with sound](https://raw.githubusercontent.com/Amon20044/human-os/main/site/human-os.mp4) · [Captions](site/en.vtt) · [Read the story](docs/film.md)
+
+Try one of these after setup.
+
+| What you need | What to ask |
 | --- | --- |
-| A friend | hey, lunch friday? |
-| A client | Are you free for lunch on Friday? |
-| A customer who already booked | You're all set for Friday. Here's the address. |
-| Someone who interrupts a call with "Wait, I meant Friday" | Stop, listen, then say "Friday. Got it." |
+| A customer email | Alex wrote "Just email me the price. No calls." The plan is $29 a month. Write my reply. |
+| Better instructions | Improve my support bot's prompt, "Be helpful." Customers keep getting asked for the same order number twice. |
+| A screen design | Write a design prompt for a bakery pickup page. I'm on my phone outside the shop. I need to know if my order is ready. |
+| A voice assistant | Give my booking assistant instructions for when someone interrupts with "Wait, I meant Friday." |
+| An honest second opinion | I want to cut our prices. Which numbers should I check first? |
+| A lesson | I don't understand percentages. Show me how to work out a tip, then let me try one. |
 
-You can give AI a role, too. A tutor might offer a hint. An editor might cut a paragraph. Tell it what you want to keep, especially the parts that sound like you.
+To get closer to your own voice, include one message you like and say who you're writing to. Leave out private details.
 
-## The same question can mean different things
+## Pick a starting point
 
-"Is it ready?" can be a customer asking about pickup or a teammate waiting to launch. If the order is packed, the customer needs the pickup time. If a check is still running, your team needs to know what's pending. Give AI the details it can use. [See examples for different kinds of work](skills/human-os/references/situation.md).
+- [Improve an AI prompt](prompts/improve.txt) or [describe a screen](prompts/design.txt).
+- [Draft follow-ups](prompts/follow-up.txt) or [set rules for automated tasks](prompts/automation.txt). Your app must enforce permissions, check delivery and skip messages when needed.
+- [Set up voice conversations](docs/voice.md). Your voice app handles the microphone and interruptions.
+- [Download Human OS Studio](https://raw.githubusercontent.com/Amon20044/human-os/main/studio/human-os.html), open it in a browser and choose **Copy instructions** to use your own style settings.
 
-## If your emails go out automatically
-
-A customer replies "We already bought it." Tomorrow's email still asks them to buy it. That's an easy mistake to miss when you have a hundred follow-ups going out.
-
-If your email tool uses AI to draft replies, put [these instructions](prompts/follow-up.txt) in its writing settings. Give it the latest conversation, the actual offer and one example of your writing. Try a few drafts before you turn on sending.
-
-Human OS can flag a message to skip. Your email tool has to block the send. On calls, your voice app handles the microphone and interruptions.
-
-For support tickets, appointment reminders and other routine work, use the [instructions for automated tasks](prompts/automation.txt). Test with delivery off. Make sure your tool can skip a duplicate, pause a risky action and keep private notes out of customer messages.
-
-## Keep using it
-
-- **In chat** you can save [the short instructions](prompts/quick.txt) in your AI's custom instructions.
-- **For sales and marketing** see [first emails and follow-ups](skills/human-os/references/outreach.md) and [campaigns](skills/human-os/references/marketing.md).
-- **For voice** see [how to handle pauses and interruptions](docs/voice.md).
-- **For Claude Code or Codex** follow the [plugin instructions](docs/install.md#codex-cli).
-
-Human OS is open source. It doesn't run a service or give AI access to your accounts. Your usual app's fees and limits still apply.
+Human OS runs inside the AI app you choose. It supplies instructions. It has no account access or storage of its own. Your usual app's limits and fees apply.
 
 <details>
-<summary>Explore the full skill</summary>
+<summary>For people building or extending an assistant</summary>
 
-[Core instructions](prompts/core.md) | [Skill and guides](skills/human-os/SKILL.md) | [Full handbook](prompts/master.md) | [Style preferences](profile.yaml) | [Add a guide](docs/extend.md)
+[Core instructions](prompts/core.md) · [Skill and guides](skills/human-os/SKILL.md) · [Full handbook](prompts/master.md) · [Style preferences](profile.yaml) · [Add a guide](docs/extend.md)
 
-If you use Claude Code, you can install the plugin from GitHub.
+[llms.txt](llms.txt) points to the files an assistant can read. [openapi.json](openapi.json) describes read-only requests for public text on GitHub. It has no endpoint for storing user data. [Host the single-page site](docs/hosting.md).
 
-```text
-/plugin install human-os --marketplace Amon20044/human-os
-```
+Human OS includes 26 editing checks adapted from [blader/humanizer](https://github.com/blader/humanizer). Use the [Humanizer skill](skills/humanizer/SKILL.md) for a separate editing pass.
 
-The guides cover conversation, writing, research, teaching, decisions and working with tools. The editing checks draw on all 26 patterns from [blader/humanizer](https://github.com/blader/humanizer). For a full editing review, use the [separate Humanizer skill](skills/humanizer/SKILL.md).
-
-[How it works](docs/behavior.md) | [Optional app checks](runtime/README.md) | [Compare replies](evals/README.md)
-
-[Examples](examples/field-guide.md) | [Test cases](tests/README.md) | [Contributing](CONTRIBUTING.md) | [Sources and credits](docs/sources.md) | [MIT license](LICENSE) | [Humanizer license](skills/humanizer/LICENSE)
+[How it works](docs/behavior.md) · [Optional local checks](runtime/README.md) · [Compare replies](evals/README.md) · [Tests](tests/README.md) · [Contribute](CONTRIBUTING.md) · [Credits](docs/sources.md) · [MIT license](LICENSE) · [Humanizer license](skills/humanizer/LICENSE)
 
 </details>

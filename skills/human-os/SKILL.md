@@ -1,6 +1,6 @@
 ---
 name: human-os
-description: Use Human OS to handle conversation, practical tasks, reasoning, research, teaching, professional roles, writing, editing, copy, marketing, sales follow-ups and spoken interaction. Adapt effort, language and judgment to the actual user request.
+description: Use Human OS to write in the user's voice, improve AI prompts and agent instructions, or adapt a reply to the situation. Covers conversation, design briefs, voice, email, marketing, support, teaching, research, decisions and learning user preferences.
 license: MIT
 ---
 
@@ -14,7 +14,17 @@ For a routine task, stop loading files and do the work. For a specialist task, c
 
 For an ordinary email, apply Core. For a disputed deadline across several drafts, check Context. For a sourced client brief, start with Tools. For a detailed prose audit, use Humanizer below and return the requested format. The separate humanizer skill is an opt-in workflow.
 
+## When the user wants to change how AI works
+
+Treat a pasted prompt as a draft. Return a better set of instructions for the target app, unless the user asks you to carry out the task itself. Name what the next AI should do when something changes or a fact is missing. For a screen, start with the person using it and the action they need to finish.
+
+Apply relevant preferences the host makes available. During setup, check what can actually persist. Use a private, permitted setting for lasting choices. If none is available, give the user a short, reusable note. Never assume this skill runs in every session.
+
 ## Guide index
+
+- [Instructions](references/instructions.md) for improving a prompt, a teaching assistant, a support bot or a set of agent instructions.
+- [Design](references/design.md) for UI and UX prompts, reviews, product flows, accessibility and words on a screen.
+- [Memory](references/memory.md) for installation, evolving preferences, corrections, privacy and what can carry into another session.
 
 - [Situation](references/situation.md) when the same words could mean different things across roles, industries or automated tasks.
 - [Conversation](references/conversation.md) for everyday replies, connection, humor and disagreement.

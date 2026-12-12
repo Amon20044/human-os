@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Human OS | Help AI sound like you</title>
+<meta name="description" content="Give your AI a feel for who you're talking to. A free skill and plugin for writing, conversation and better prompts.">
+<meta name="theme-color" content="#f8f6ef">
+<meta property="og:title" content="Human OS | Help AI sound like you">
+<meta property="og:description" content="Your friend just texted you bad news. Would you send interview tips?">
+<meta property="og:image" content="https://raw.githubusercontent.com/Amon20044/human-os/main/site/poster.jpg">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="type.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="prompts.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" class="defs"><defs>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect width="13" height="14" x="8" y="8" rx="3"/><path d="M5 16H4a2 2 0 0 1-2-2V5a3 3 0 0 1 3-3h9a2 2 0 0 1 2 2v1"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4 20 12 7 20Z" fill="currentColor"/></symbol>
+</defs></svg>
+<div class="page">
+<header>
+  <a class="brand" href="./"><span><img src="mark.svg" alt="" width="33" height="30"></span>Human OS</a>
+  <nav aria-label="Main">
+    <button data-open="library">Examples</button>
+    <button data-open="setup">How to install</button>
+    <a class="git" href="https://github.com/Amon20044/human-os" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#arr"/></svg></a>
+  </nav>
+</header>
+<main>
+  <section class="pitch">
+    <h1>Help AI sound<br><i>like you.<svg aria-hidden="true" viewBox="0 0 366 36"><path d="M7 28C97 7 225 -2 361 16Q266 10 192 28"/></svg></i></h1>
+    <p>Human OS helps your AI pick up your style and write for the person on the other end.</p>
+    <div class="actions">
+      <button class="primary" data-copy="install"><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy install prompt</span></button>
+      <button id="watch" data-open="screen"><b><svg aria-hidden="true"><use href="#play"/></svg></b>Watch film <small>0:28</small></button>
+    </div>
+    <div class="hint" id="hint">Paste it into your AI chat. <button data-open="setup">See other options</button></div>
+  </section>
+  <section class="demo" aria-label="See how the reply changes with the relationship">
+    <div class="float"><img src="faces.webp" alt="" width="438" height="420"></div>
+    <div class="thread">
+      <div class="from">Sam</div>
+      <div class="message">I didn't get the job.</div>
+      <div class="reply" role="status" aria-atomic="true">oh sam. want me to come over?</div>
+    </div>
+    <div class="picker">
+      <span>Reply as Sam's</span>
+      <div class="roles" role="group" aria-label="Choose a relationship">
+        <button aria-pressed="true">Best friend</button><button aria-pressed="false">Mentor</button>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><span>Free AI skill &amp; plugin</span><a href="human-os-skill.zip" download>Download skill <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M6 10l6 6 6-6M3 17v4h18v-4"/></svg></a></footer>
+</div>
+<dialog id="screen" aria-label="Human OS film">
+  <button class="exit" aria-label="Close film"><svg><use href="#close"/></svg></button>
+  <video controls playsinline preload="none" poster="poster.jpg" width="1920" height="1080" src="human-os.mp4">
+    <track kind="captions" label="English" src="en.vtt" srclang="en">
+    <a href="human-os.mp4">Download film</a>
+  </video>
+  <div class="filmbar"><a href="human-os.mp4" download>Save film</a><button class="primary" data-copy="install"><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy install prompt</span></button></div>
+</dialog>
+<dialog id="setup" aria-labelledby="setup-title">
+  <button class="exit" aria-label="Close instructions"><svg><use href="#close"/></svg></button>
+  <h2 id="setup-title">Get Human OS</h2>
+  <div class="tabs" role="group" aria-label="Choose an app">
+    <button data-choice="install" aria-pressed="true">Any chat</button><button data-choice="quick" aria-pressed="false">Short prompt</button><button data-choice="claude" aria-pressed="false">Claude Code</button><button data-choice="codex" aria-pressed="false">Codex</button>
+  </div>
+  <p class="detail">Paste this into a chat. If your app can't read links, use the short prompt. Future chats need memory or saved instructions.</p>
+  <textarea readonly aria-label="Installation text" spellcheck="false"></textarea>
+  <div class="foot"><button class="primary" data-copy="install"><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy install prompt</span></button><a href="human-os-skill.zip" download>Download skill ZIP</a></div>
+</dialog>
+<dialog id="library" aria-labelledby="library-title">
+  <button class="exit" aria-label="Close examples"><svg><use href="#close"/></svg></button>
+  <h2 id="library-title">Try it on your work</h2>
+  <p>After setup, paste an example into your chat. Change the details to fit.</p>
+  <div class="tabs" role="group" aria-label="Example tasks">
+    <button data-choice="email" aria-pressed="true">Email</button><button data-choice="voice" aria-pressed="false">Voice</button><button data-choice="design" aria-pressed="false">Design</button><button data-choice="agent" aria-pressed="false">AI prompts</button>
+  </div>
+  <textarea readonly aria-label="Example text" spellcheck="false"></textarea>
+  <div class="foot"><button class="primary" data-copy="email"><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy example</span></button><button id="how">How to install</button></div>
+</dialog>
+<dialog id="manual" aria-label="Copy text manually">
+  <button class="exit" aria-label="Close"><svg><use href="#close"/></svg></button><h2>Copy this text</h2>
+  <p>Your browser needs you to copy it by hand.</p>
+  <textarea readonly aria-label="Selected text" spellcheck="false"></textarea>
+</dialog>
+<div id="status" role="status" aria-atomic="true"></div>
+<noscript><a href="install.txt">Read install prompt</a> · <a href="human-os.mp4">Watch the film</a></noscript>
+</body>
+</html>

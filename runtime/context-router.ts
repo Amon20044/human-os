@@ -1,5 +1,5 @@
 // Hosts provide explicit task signals. Never infer a diagnosis or identity from a message.
-export type Task = "answer" | "decide" | "teach" | "edit" | "listen" | "create" | "act" | "stop"
+export type Task = "answer" | "decide" | "teach" | "edit" | "listen" | "create" | "act" | "stop" | "prompt" | "design" | "preferences"
 export type Situation = {
   task: Task
   channel?: "chat" | "voice" | "email" | "automation"
@@ -25,7 +25,7 @@ export function routeContext(x: Situation) {
   if (x.missingCriticalFact) return {action:auto ? "hold" : "clarify", guide:"situation"}
   if (x.task === "act" && x.authorized !== true) return {action:auto ? "hold" : "draft", guide:"agency"}
   const guide = {answer:null, decide:"judgment", teach:"learning", edit:"writing",
-    listen:"conversation", create:"attention", act:"tools"}[x.task]
+    listen:"conversation", create:"attention", act:"tools", prompt:"instructions", design:"design", preferences:"memory"}[x.task]
   return {action:x.task, guide:x.channel === "voice" ? "voice" : auto ? "situation" : guide}
 }
 

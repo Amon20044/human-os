@@ -1,0 +1,5 @@
+Turn my idea into a short design brief another AI can use. Start with who is on the screen, what they want to finish and what could go wrong. Use my facts, brand and existing patterns. Avoid invented prices, customers or proof. Name the first thing the person should see, the main action, the words on it and what visibly changes afterward.
+
+Include only the states this task needs. Explain how to recover from mistakes, keep work when a connection drops, use a keyboard or screen reader and finish on a narrow phone. If I asked for a working screen and you can build it, build it and test the main action. If I asked for instructions, return the brief only.
+
+Use everyday words. Omit stock phrases, semicolons, em dashes and en dashes in new prose unless requested. Preserve exact source text and required syntax.

@@ -33,3 +33,32 @@ for file in [root / "AGENTS.md", *prompts.glob("*.*"), *(root / "skills").rglob(
     for n, line in enumerate(read(file).splitlines(), 1):
         assert not re.search(r"[\x3b\u2013\u2014\u2018\u2019\u201c\u201d\u2026]", line), (file, n)
 print("Prompt copies, guide links, editing checks and punctuation passed.")
+
+import json
+from zipfile import ZipFile
+
+site = root / 'site'
+api = json.loads(read(root / 'openapi.json'))
+assert api['servers'] == [{'url':'https://raw.githubusercontent.com/Amon20044/human-os/main'}]
+assert all(set(methods) == {'get'} for methods in api['paths'].values())
+assert len({methods['get']['operationId'] for methods in api['paths'].values()}) == len(api['paths'])
+for path in api['paths']:
+    file = (root / path.lstrip('/')).resolve()
+    assert root in file.parents and file.is_file(), path
+for file in ('llms.txt', 'openapi.json', 'assets/mark.svg', 'prompts/install.txt'):
+    assert read(root / file) == read(site / Path(file).name)
+for file in ('llms.txt','prompts/install.txt'):
+    for path in re.findall(r'https://raw.githubusercontent\.com/Amon20044/human-os/main(/[^\s)]+)', read(root / file)):
+        assert path in api['paths'] or path == '/openapi.json', path
+assert read(prompts / 'install.txt').strip() in read(root / 'README.md')
+copies = json.loads(read(site / 'prompts.js').split(' = ',1)[1])
+for key in ('install','quick'):
+    assert copies[key] == read(prompts / (key+'.txt')).strip()
+with ZipFile(site / 'human-os-skill.zip') as archive:
+    contents = {f.relative_to(skill.parent).as_posix():f.read_bytes()
+                for f in skill.rglob('*') if f.is_file() and f.suffix in ('.md','.yaml')}
+    assert contents == {name:archive.read(name) for name in archive.namelist()}
+for name in ('plugin.json','.claude-plugin/plugin.json','.codex-plugin/plugin.json','profiles/default.json'):
+    assert 'version' not in json.loads(read(root / name))
+assert 'version' not in json.loads(read(root / '.claude-plugin/marketplace.json'))['plugins'][0]
+print("Website prompts, file map, public read-only operations, ZIP and manifests passed.")

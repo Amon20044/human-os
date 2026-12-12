@@ -1,5 +1,11 @@
 # Changes
 
+## Install and personalize
+
+- Copy one prompt from the README or the site. There are also skill downloads and plugin commands.
+- Added guides for agent instructions, product design and remembering preferences. Removed product release numbers.
+- Added a short captioned film and a site that can run from a static folder.
+
 ## Behavioral Constitution and Studio
 
 - Added a short constitution to the everyday, project and plugin instructions. A direct punctuation request can override a writing default.

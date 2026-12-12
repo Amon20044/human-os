@@ -1,6 +1,6 @@
 interface:
   display_name: "Human OS"
-  short_description: "Help AI sound like you in emails, chats and calls"
-  default_prompt: "Use $human-os to handle this request in the right tone and format."
+  short_description: "Make AI replies and instructions sound like you"
+  default_prompt: "Use $human-os to fit this reply or prompt to the reader, the facts and my voice."
 policy:
   allow_implicit_invocation: true

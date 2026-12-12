@@ -1,0 +1,25 @@
+# Human OS
+
+> A plugin and a skill for improving AI replies and instructions. Use the smallest relevant file. The user decides what the app can remember or do.
+
+## Start here
+
+- [Install prompt](https://raw.githubusercontent.com/Amon20044/human-os/main/prompts/install.txt) for a user who wants help with setup
+- [Installation](https://raw.githubusercontent.com/Amon20044/human-os/main/docs/install.md) for chat, Codex, Claude Code and skill uploads
+- [Quick instructions](https://raw.githubusercontent.com/Amon20044/human-os/main/prompts/quick.txt) for small instruction fields
+- [Core](https://raw.githubusercontent.com/Amon20044/human-os/main/prompts/core.md) for the full everyday behavior
+- [Skill index](https://raw.githubusercontent.com/Amon20044/human-os/main/skills/human-os/SKILL.md) for individual guides relative to the skill folder
+
+## By task
+
+- [Improve a prompt](https://raw.githubusercontent.com/Amon20044/human-os/main/prompts/improve.txt) for a reusable agent instruction
+- [Design a screen](https://raw.githubusercontent.com/Amon20044/human-os/main/prompts/design.txt) for a design brief
+- [Memory](https://raw.githubusercontent.com/Amon20044/human-os/main/skills/human-os/references/memory.md) for private preferences and corrections
+- [Email](https://raw.githubusercontent.com/Amon20044/human-os/main/prompts/follow-up.txt) for drafts and opt-outs
+- [Voice](https://raw.githubusercontent.com/Amon20044/human-os/main/prompts/voice-live.md) for spoken conversation
+- [Automation](https://raw.githubusercontent.com/Amon20044/human-os/main/prompts/automation.txt) for permitted actions
+
+## Optional
+
+- [OpenAPI](https://raw.githubusercontent.com/Amon20044/human-os/main/openapi.json) describes public read-only files on GitHub. No account, memory or write endpoint.
+- [Source](https://github.com/Amon20044/human-os) for the plugin, license and examples

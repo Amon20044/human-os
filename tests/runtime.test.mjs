@@ -111,3 +111,12 @@ test("the default and each preset use the same fourteen controls",()=>{
     for(const [key,n] of Object.entries(preset)) assert.ok(key in profile.personality && n>=0 && n<=100)
   }
 })
+test("prompt, design and preference requests have distinct instructions",()=>{
+  for (const [task, guide] of [["prompt","instructions"],["design","design"],["preferences","memory"]]) {
+    const result = planResponse({task},profile)
+    assert.equal(result.guide,guide)
+    assert.ok(read("skills/human-os/references/"+guide+".md").startsWith("# "))
+    assert.equal(routeContext({task,channel:"automation",missingCriticalFact:true}).action,"hold")
+    assert.equal(routeContext({task,channel:"voice",interrupted:true}).action,"yield")
+  }
+})

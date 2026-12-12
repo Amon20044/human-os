@@ -1,5 +1,11 @@
 # Use Human OS
 
+## Install from a prompt
+
+Copy the [install prompt](../prompts/install.txt) into your AI. It can use the linked files when your app supports links. If the app can't read GitHub, copy the [short instructions](../prompts/quick.txt) directly into its custom instructions or paste them at the beginning of a chat. If the app accepts skills, download [the skill ZIP](https://raw.githubusercontent.com/Amon20044/human-os/main/site/human-os-skill.zip).
+
+To test what carries over, ask it to remember "For project updates, lead with the blocker". Check the private setting if your app exposes it, then start a fresh chat and ask for an update from a few facts. You can change or remove the preference in that app. [What Human OS learns](../skills/human-os/references/memory.md).
+
 ## Start in a chat
 
 Copy the [short instructions](../prompts/quick.txt) into your usual chat. Below them, paste a message and say who it is for. Try "A customer just replied that they already bought it. Should I send the next sales email?"

@@ -1,0 +1,268 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Human OS instructions",
+    "description": "Read public text from GitHub. These requests take no personal data and cannot save settings, install software or send messages.",
+    "version": "main"
+  },
+  "servers": [
+    {
+      "url": "https://raw.githubusercontent.com/Amon20044/human-os/main"
+    }
+  ],
+  "security": [],
+  "paths": {
+    "/llms.txt": {
+      "get": {
+        "operationId": "listHumanOsFiles",
+        "summary": "Find the right instructions for a task",
+        "responses": {
+          "200": {
+            "description": "Public Human OS instructions as UTF-8 text",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "File unavailable"
+          }
+        }
+      }
+    },
+    "/prompts/core.md": {
+      "get": {
+        "operationId": "getHumanOsCore",
+        "summary": "Read everyday behavior and writing guidance",
+        "responses": {
+          "200": {
+            "description": "Public Human OS instructions as UTF-8 text",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "File unavailable"
+          }
+        }
+      }
+    },
+    "/prompts/quick.txt": {
+      "get": {
+        "operationId": "getShortInstructions",
+        "summary": "Read the short copy for custom instructions",
+        "responses": {
+          "200": {
+            "description": "Public Human OS instructions as UTF-8 text",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "File unavailable"
+          }
+        }
+      }
+    },
+    "/skills/human-os/SKILL.md": {
+      "get": {
+        "operationId": "getHumanOsSkill",
+        "summary": "Find specialist guides in the skill folder",
+        "responses": {
+          "200": {
+            "description": "Public Human OS instructions as UTF-8 text",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "File unavailable"
+          }
+        }
+      }
+    },
+    "/skills/human-os/references/memory.md": {
+      "get": {
+        "operationId": "getMemoryGuide",
+        "summary": "Read guidance on handling preferences with permission",
+        "responses": {
+          "200": {
+            "description": "Public Human OS instructions as UTF-8 text",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "File unavailable"
+          }
+        }
+      }
+    },
+    "/prompts/improve.txt": {
+      "get": {
+        "operationId": "getPromptEditor",
+        "summary": "Get the prompt for improving AI instructions",
+        "responses": {
+          "200": {
+            "description": "Public Human OS instructions as UTF-8 text",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "File unavailable"
+          }
+        }
+      }
+    },
+    "/prompts/design.txt": {
+      "get": {
+        "operationId": "getDesignBrief",
+        "summary": "Get the prompt for describing a screen",
+        "responses": {
+          "200": {
+            "description": "Public Human OS instructions as UTF-8 text",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "File unavailable"
+          }
+        }
+      }
+    },
+    "/prompts/voice-live.md": {
+      "get": {
+        "operationId": "getVoiceGuide",
+        "summary": "Read conversation and turn-taking instructions",
+        "responses": {
+          "200": {
+            "description": "Public Human OS instructions as UTF-8 text",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "File unavailable"
+          }
+        }
+      }
+    },
+    "/prompts/automation.txt": {
+      "get": {
+        "operationId": "getAutomationGuide",
+        "summary": "Read rules for automated tasks",
+        "responses": {
+          "200": {
+            "description": "Public Human OS instructions as UTF-8 text",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "File unavailable"
+          }
+        }
+      }
+    },
+    "/prompts/follow-up.txt": {
+      "get": {
+        "operationId": "getEmailGuide",
+        "summary": "Read drafting and contact preferences",
+        "responses": {
+          "200": {
+            "description": "Public Human OS instructions as UTF-8 text",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "File unavailable"
+          }
+        }
+      }
+    },
+    "/docs/install.md": {
+      "get": {
+        "operationId": "getInstallGuide",
+        "summary": "Read setup steps by app",
+        "responses": {
+          "200": {
+            "description": "Public Human OS instructions as UTF-8 text",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "File unavailable"
+          }
+        }
+      }
+    },
+    "/prompts/install.txt": {
+      "get": {
+        "operationId": "getSetupPrompt",
+        "summary": "Read the copyable setup prompt",
+        "responses": {
+          "200": {
+            "description": "Public Human OS instructions as UTF-8 text",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "File unavailable"
+          }
+        }
+      }
+    }
+  }
+}

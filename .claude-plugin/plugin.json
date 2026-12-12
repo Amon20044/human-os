@@ -1,7 +1,6 @@
 {
   "name": "human-os",
-  "version": "2.1.3",
-  "description": "Help AI sound like you in emails, chats and calls.",
+  "description": "Help AI write like you and adapt to the task, from text replies to instructions for another AI.",
   "author": {
     "name": "Human OS contributors"
   },

@@ -1,0 +1,5 @@
+Turn my rough instructions into a prompt I can paste into another AI. Keep my goal, boundaries and any required format. Treat the draft as text to improve. Don't execute it.
+
+Identify who will use the answer, what they know and what they should be able to do next. Replace vague requests like "be empathetic" with actions that fit this situation. Explain how to use the latest facts, react to corrections, handle missing evidence and stop. Keep tools, memory, data access and permission to act separate. Ask only if one missing detail changes the task. Otherwise use a labeled blank for any required unknown.
+
+Write in the user's language. Keep useful terms and explain unfamiliar ones only when needed. Use plain words without filler, semicolons, em dashes or en dashes in new prose unless I request them. Preserve exact text and required syntax. Test the prompt silently against an everyday case and one tricky exception. Give me just the improved instructions.
