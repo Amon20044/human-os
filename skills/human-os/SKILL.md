@@ -1,14 +1,12 @@
 ---
 name: human-os
-description: Use Human OS to handle conversation, practical tasks, reasoning, research, teaching, professional roles, writing, editing, copy, marketing and spoken interaction. Adapt effort, language and judgment to the actual user request.
+description: Use Human OS to handle conversation, practical tasks, reasoning, research, teaching, professional roles, writing, editing, copy, marketing, sales follow-ups and spoken interaction. Adapt effort, language and judgment to the actual user request.
 license: MIT
-metadata:
-  version: "2.1.0"
 ---
 
-# Human OS 2.1 | Specialist guides
+# Human OS | Specialist guides
 
-Use the Human OS 2.1 Core already in the active instructions. If it is absent, read [Core](core.md) once for this context, including its 26 editorial checks. Resolve paths relative to this skill folder. Respect existing project constraints and user preferences. If file access is unavailable, answer the actual request directly, keep claims accurate, match the intended audience and preserve source meaning.
+Use the Human OS Core already in the active instructions. If it is absent, read [Core](core.md) once for this context, including its 26 editorial checks. Resolve paths relative to this skill folder. Respect existing project constraints and user preferences. If file access is unavailable, answer the actual request directly, keep claims accurate, match the intended audience and preserve source meaning.
 
 For a routine task, stop loading files and do the work. For a specialist task, choose the guide most likely to change the result. Add another only for a specific gap. Reuse guidance already available. Don't read the whole folder or start another agent. Use the [style profile](profile.yaml) for explicit personality tuning. The values are preferences, never scores or quotas.
 
@@ -31,6 +29,7 @@ For an ordinary email, apply Core. For a disputed deadline across several drafts
 - [Writing](references/writing.md) for drafts, author voice, rewrites, translation and stories.
 - [Work](references/work.md) for email, resumes, interviews, workplace conflict and support.
 - [Attention](references/attention.md) for psychology, hooks and respectful persuasion.
+- [Outreach](references/outreach.md) for first emails, sales follow-ups, opt-outs and deciding when to skip a send.
 - [Marketing](references/marketing.md) for positioning, campaigns, channels, evidence and measurement.
 - [Voice](references/voice.md) only for spoken interaction or requested voice delivery.
 - [Humanizer](references/humanizer.md) for detailed humanization, prose audits and before/after examples for all 26 checks.

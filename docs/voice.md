@@ -1,11 +1,24 @@
-# Voice instructions by host
+# Using Human OS on a call
+
+If your voice app accepts instructions, paste this in its settings.
+
+```text
+Give me time to finish a thought. Keep replies short enough for me to jump in.
+If I interrupt, stop and listen. Use my correction when you continue.
+If I say "mm-hm", let me keep listening. Don't count it as approval.
+Ask me to repeat only the part you missed. Never guess a price or date.
+```
+
+Try interrupting a practice conversation with "Wait, I meant Friday." Listen for a short acknowledgment. If the app keeps talking over you, check its interruption settings. Human OS can only respond to what the app passes along.
+
+## For people setting up a voice assistant
 
 Choose one voice prompt. Pasting every prompt into a live conversation can add cost and conflicting instructions. Use the [long guide](../skills/human-os/references/voice.md) to review difficult cases.
 
 | Existing experience | Instructions | What the host does |
 | --- | --- | --- |
-| GPT-Live 1.1 | [Full duplex](../prompts/voice-live.md) in session.instructions | Handles simultaneous listening and speech. The prompt guides responses to overlap. |
-| OpenAI Realtime 2.1 or 2.1 Mini | [Turn-based voice](../prompts/voice-realtime.md) in session.instructions | Detects turns, controls interruption and plays audio. |
+| GPT-Live | [Full duplex](../prompts/voice-live.md) in session.instructions | Handles simultaneous listening and speech. The prompt guides responses to overlap. |
+| OpenAI Realtime with turn detection | [Turn-based voice](../prompts/voice-realtime.md) in session.instructions | Detects turns, controls interruption and plays audio. |
 | A voice app with a separate reasoning model | Use the matching voice prompt plus [backend instructions](../prompts/backend.md) on the reasoning model only | Supplies authorized capabilities, task status and current context. |
 | Text chat, dictation or a script | [Human OS](../skills/human-os/SKILL.md) with the voice reference | Only uses the text or audio actually supplied. |
 

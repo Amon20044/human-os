@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "human-os",
-  "version": "2.1.0",
-  "description": "Adapt replies, research, teaching, decisions and writing to the person and task.",
+  "version": "2.1.1",
+  "description": "Help AI sound like you in emails, chats and calls.",
   "author": {
     "name": "Human OS contributors"
   },

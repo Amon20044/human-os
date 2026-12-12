@@ -1,7 +1,7 @@
 {
   "name": "human-os",
-  "version": "2.1.0",
-  "description": "Adapt replies, research, teaching, decisions and writing to the person and task.",
+  "version": "2.1.1",
+  "description": "Help AI sound like you in emails, chats and calls.",
   "author": {
     "name": "Human OS contributors"
   },
@@ -10,7 +10,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Human OS",
-    "shortDescription": "Adapt replies, research, teaching, decisions and writing to the person and task.",
+    "shortDescription": "Help AI sound like you in emails, chats and calls.",
     "category": "Productivity"
   }
 }

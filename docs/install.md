@@ -1,5 +1,13 @@
 # Use Human OS
 
+## Start in a chat
+
+Copy the [short instructions](../prompts/quick.txt) into your usual chat. Below them, paste a message and say who it is for. Try "A customer just replied that they already bought it. Should I send the next sales email?"
+
+To keep using it, save the text in your app's custom instructions if it has them. For an email tool, use [the follow-up instructions](../prompts/follow-up.txt) with automatic sending off while you test. For calls, start with [voice setup](voice.md).
+
+The rest of this page is for people who want to install a plugin or change project settings.
+
 ## Project defaults
 
 Use Core as a persistent foundation plus the plugin for specialist requests. In this checkout, [AGENTS.md](../AGENTS.md) contains Core and a short instruction about using the guides. [.claude/CLAUDE.md](../.claude/CLAUDE.md) imports that same file. Start a new trusted session in the checkout. No global configuration change is required. The local guide index works without an installed plugin when the agent can read project files.
@@ -15,13 +23,13 @@ To remove the default, remove only the Human OS section and any import you added
 
 ### Check the setup
 
-In Codex versions supporting `codex debug prompt-input`, inspect the initial prompt locally. Look for one Human OS 2.1 Core heading and no full specialist guide bodies. Avoid sharing the raw prompt because it can contain private project instructions. In Claude Code, inspect the active instruction files with `/memory`. Host settings, project trust, context limits and directory overrides can affect discovery.
+In Codex versions supporting `codex debug prompt-input`, inspect the initial prompt locally. Look for one Human OS | Core heading and no full specialist guide bodies. Avoid sharing the raw prompt because it can contain private project instructions. In Claude Code, inspect the active instruction files with `/memory`. Host settings, project trust, context limits and directory overrides can affect discovery.
 
 See [Codex project instructions](https://developers.openai.com/codex/guides/agents-md) and [Claude Code memory](https://code.claude.com/docs/en/memory).
 
 ## Any chat or instruction field
 
-Pick the smallest version that fits your task. Use [Quick](../prompts/quick.txt) for a short custom field. [Core](../prompts/core.md) includes the full set of 26 concise prose checks. [Master](../prompts/master.md) is a much longer handbook with all 18 guides. Check the host's instruction size limit before pasting.
+Pick the smallest version that fits your task. Use [Quick](../prompts/quick.txt) for a short custom field. [Core](../prompts/core.md) includes the full set of 26 concise prose checks. [Master](../prompts/master.md) is a much longer handbook with all the guides. Check the host's instruction size limit before pasting.
 
 Open the raw file, copy the text and put it in the host's system, project or custom instructions. If you only have a chat box, paste the prompt before the task in that conversation. Don't stack multiple versions. A current background instruction can say "Use Human OS as the default approach for this project and consult specialist guides only when they help." The host still needs the actual skill or prompt available.
 
@@ -56,11 +64,11 @@ In a fresh session try the namespaced skills.
 
 For a temporary local checkout, run `claude --plugin-dir ./human-os` from its parent. For a host accepting uploaded Agent Skills, zip the human-os folder inside skills/ with SKILL.md, core.md, profile.yaml, agents/ and references/ intact. Don't upload the entire repository as a single skill. A Claude Code marketplace is separate from the Claude chat interface.
 
-## Upgrading from 1.0 or 2.0
+## Updating Human OS
 
-If you pasted instructions, replace the old copy. For a manually installed skill, replace the whole folder after preserving any personal edits. For marketplace installations, refresh the marketplace and update the plugin through your host. Refresh any manually copied project instructions too. Check for version 2.1.0 and start a fresh session.
+If you pasted instructions, replace the old copy. For a manually installed skill, replace the whole folder after preserving any personal edits. For marketplace installations, refresh the marketplace and update the plugin through your host. Refresh any manually copied project instructions too. Start a fresh session.
 
-Claude Code terminal commands:
+Run these commands in Claude Code.
 
 ```sh
 claude plugin marketplace update human-os-collection

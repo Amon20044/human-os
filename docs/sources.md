@@ -4,7 +4,7 @@ Human OS expands the creator's two overlapping Human OS briefs and communication
 
 ## Humanizer
 
-The bundled [Humanizer skill](../skills/humanizer/SKILL.md) uses the instruction body and [license](../skills/humanizer/LICENSE) from [blader/humanizer at a32f24407364c74c812b43c15926d638bee1e072](https://github.com/blader/humanizer/tree/a32f24407364c74c812b43c15926d638bee1e072), skill metadata version 4.0.0. Copyright (c) 2025 Siqi Chen. We added the Claude Code explicit-invocation field to the skill frontmatter and provided a Codex activation policy. The upstream instruction body is unchanged. The [detailed reference](../skills/human-os/references/humanizer.md) and Master reproduce the numbered pattern sections with a Human OS introduction and the original license. The 26 shorter checks in Core, Master and the main skill are adaptations. The Quick text is a summary. Keep the attribution and MIT notice when redistributing.
+The bundled [Humanizer skill](../skills/humanizer/SKILL.md) uses the instruction body and [license](../skills/humanizer/LICENSE) from [blader/humanizer at a32f24407364c74c812b43c15926d638bee1e072](https://github.com/blader/humanizer/tree/a32f24407364c74c812b43c15926d638bee1e072). Copyright (c) 2025 Siqi Chen. We added the Claude Code explicit-invocation field to the skill frontmatter and provided a Codex activation policy. The upstream instruction body is unchanged. The [detailed reference](../skills/human-os/references/humanizer.md) and Master reproduce the numbered pattern sections with a Human OS introduction and the original license. The 26 shorter checks in Core, Master and the main skill are adaptations. The Quick text is a summary. Keep the attribution and MIT notice when redistributing.
 
 ## Further reading
 

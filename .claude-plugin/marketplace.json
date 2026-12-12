@@ -7,8 +7,8 @@
     {
       "name": "human-os",
       "source": "./",
-      "description": "Adapt replies, research, teaching, decisions and writing to the person and task.",
-      "version": "2.1.0"
+      "description": "Help AI sound like you in emails, chats and calls.",
+      "version": "2.1.1"
     }
   ],
   "metadata": {
