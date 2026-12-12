@@ -1,5 +1,11 @@
 # Changes
 
+## 2.1.0
+
+- Added persistent project defaults for Codex and Claude Code. A fresh checkout includes Core and access to the local index. No global settings are changed.
+- Moved the plugin's copy of Core and the style profile out of the main skill entry point. The skill reuses active Core instructions, or reads its included copy when used alone.
+- Added setup, migration and removal instructions. Update entire manually installed skill folders, including core.md and profile.yaml.
+
 ## 2.0.0
 
 - Integrated 26 editorial checks into Core, the main skill and Master. The skill and Master also contain the detailed Humanizer pattern examples.

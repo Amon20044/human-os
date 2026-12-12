@@ -1,5 +1,24 @@
 # Use Human OS
 
+## Project defaults
+
+Use Core as a persistent foundation plus the plugin for specialist requests. In this checkout, [AGENTS.md](../AGENTS.md) contains Core and a short instruction about using the guides. [.claude/CLAUDE.md](../.claude/CLAUDE.md) imports that same file. Start a new trusted session in the checkout. No global configuration change is required. The local guide index works without an installed plugin when the agent can read project files.
+
+### Use in another project
+
+1. Install the plugin for your host using the commands below. For a project without marketplace access, copy the entire skills/human-os folder into the same relative location in the target project, provided that location is free.
+2. For Codex, add the contents of [AGENTS.md](../AGENTS.md) to the target project's AGENTS.md once. Merge with existing instructions. Preserve project-specific requirements and any existing override files.
+3. For Claude Code in the same project, add a single line containing `@AGENTS.md` to the root CLAUDE.md if that file is not already loaded. On a Claude-only project you may put the contents of AGENTS.md directly into CLAUDE.md instead. Keep just one copy of Core in active instructions.
+4. Restart in the project. For a simple reply, Core should be sufficient. For a task needing specialist guidance, the skill can consult a focused reference. If automatic selection is unavailable, invoke the skill explicitly. Never paste Master on top of Core.
+
+To remove the default, remove only the Human OS section and any import you added solely for it. Leave existing project instructions intact. An installed plugin is managed separately through its host.
+
+### Check the setup
+
+In Codex versions supporting `codex debug prompt-input`, inspect the initial prompt locally. Look for one Human OS 2.1 Core heading and no full specialist guide bodies. Avoid sharing the raw prompt because it can contain private project instructions. In Claude Code, inspect the active instruction files with `/memory`. Host settings, project trust, context limits and directory overrides can affect discovery.
+
+See [Codex project instructions](https://developers.openai.com/codex/guides/agents-md) and [Claude Code memory](https://code.claude.com/docs/en/memory).
+
 ## Any chat or instruction field
 
 Pick the smallest version that fits your task. Use [Quick](../prompts/quick.txt) for a short custom field. [Core](../prompts/core.md) includes the full set of 26 concise prose checks. [Master](../prompts/master.md) is a much longer handbook with all 18 guides. Check the host's instruction size limit before pasting.
@@ -35,11 +54,11 @@ In a fresh session try the namespaced skills.
 /human-os:humanizer Lightly edit this draft and preserve my phrasing.
 ```
 
-For a temporary local checkout, run `claude --plugin-dir ./human-os` from its parent. For a host accepting uploaded Agent Skills, zip the human-os folder inside skills/ with SKILL.md and references/ intact. Don't upload the entire repository as a single skill. A Claude Code marketplace is separate from the Claude chat interface.
+For a temporary local checkout, run `claude --plugin-dir ./human-os` from its parent. For a host accepting uploaded Agent Skills, zip the human-os folder inside skills/ with SKILL.md, core.md, profile.yaml, agents/ and references/ intact. Don't upload the entire repository as a single skill. A Claude Code marketplace is separate from the Claude chat interface.
 
-## Upgrading from 1.0
+## Upgrading from 1.0 or 2.0
 
-If you pasted instructions, replace the old copy. For a manually installed skill, replace the whole folder after preserving any personal edits. For marketplace installations, refresh the marketplace and update the plugin through your host. Check for version 2.0.0 and start a fresh session.
+If you pasted instructions, replace the old copy. For a manually installed skill, replace the whole folder after preserving any personal edits. For marketplace installations, refresh the marketplace and update the plugin through your host. Refresh any manually copied project instructions too. Check for version 2.1.0 and start a fresh session.
 
 Claude Code terminal commands:
 
@@ -69,7 +88,7 @@ For search and existing tools see [tool guidance](../skills/human-os/references/
 
 ## Customize and verify
 
-The [profile](../profile.yaml) expresses preferences. To change the installed behavior, edit the matching block in the skill or prompt you actually use. The YAML file isn't executed. Keep sensitive examples in your own private instructions. Public contributions should use fictional data.
+The [profile](../profile.yaml) expresses preferences. To change the installed behavior, edit the profile in the skill folder or the matching block in Master. For a preference that should always apply, add it to your project instructions. The YAML file isn't executed. Keep sensitive examples in your own private instructions. Public contributions should use fictional data.
 
 Try the [behavior checks](../tests/README.md) in a fresh chat. If a result sounds wrong, check whether the host loaded the skill, whether another instruction conflicts, and whether the examples reflect the intended audience. Avoid stacking multiple versions of the same prompt.
 

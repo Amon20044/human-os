@@ -8,7 +8,7 @@
       "name": "human-os",
       "source": "./",
       "description": "Adapt replies, research, teaching, decisions and writing to the person and task.",
-      "version": "2.0.0"
+      "version": "2.1.0"
     }
   ],
   "metadata": {

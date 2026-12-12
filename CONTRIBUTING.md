@@ -4,9 +4,9 @@ Start with a concrete failure and a fictional example. Show what a person needs 
 
 ## Source layout
 
-- [Core](prompts/core.md) is the default behavior. Keep its text identical in [the skill](skills/human-os/SKILL.md) and [Master](prompts/master.md).
+- [Core](prompts/core.md) is the default behavior. Keep its text identical in [the packaged core](skills/human-os/core.md), [project defaults](AGENTS.md) and [Master](prompts/master.md). Keep .claude/CLAUDE.md as a single import of AGENTS.md.
 - [Quick](prompts/quick.txt) is an intentionally short alternative. It summarizes the foundation.
-- [Profile](profile.yaml) is the canonical set of style preferences. Keep the copies in the skill and Master aligned.
+- [Profile](profile.yaml) is the canonical set of style preferences. Keep the copies in [the skill folder](skills/human-os/profile.yaml) and Master aligned.
 - Topic guides live in [references](skills/human-os/references). Link every guide in the skill and include each in Master. See [extension instructions](docs/extend.md).
 - Preserve the pinned upstream Humanizer body and MIT notice. Document any version or integration changes in [sources](docs/sources.md).
 

@@ -1,6 +1,6 @@
 ![Human OS. Your words, on a good day.](assets/cover.svg)
 
-# Human OS 2.0
+# Human OS 2.1
 
 An open-source set of instructions for AI assistants. It helps an agent decide how much work a question needs, when to look something up, how to explain a hard idea and when a two-word reply is enough.
 
@@ -25,6 +25,12 @@ An open-source set of instructions for AI assistants. It helps an agent decide h
 > The counts show an increase. To credit the campaign, we'd need to know what else changed and how sales compared with a similar group that didn't see it.
 
 The facts stay fixed. The task changes. Human OS gives an assistant guidance for recognizing the difference.
+
+## Recommended setup
+
+Use [Core](prompts/core.md) as the project default and let the plugin supply specialist guides on demand. **This checkout already includes that setup.** Codex reads [AGENTS.md](AGENTS.md). Claude Code imports it through [.claude/CLAUDE.md](.claude/CLAUDE.md). In this repository the guides are also available locally, even without a marketplace installation.
+
+For another project, [follow the project setup](docs/install.md#project-defaults). A plugin installation by itself does not rewrite project instructions.
 
 ## Pick a starting point
 
@@ -87,7 +93,7 @@ decisions from proposals and draft a short handoff. Don't send it.
 
 ## Editing is built in
 
-The core, main skill and master prompt all include 26 checks adapted from [blader/humanizer](https://github.com/blader/humanizer). They apply silently to prose within the requested scope. The default output is usable copy. For the original multi-stage editing review, explicitly invoke the [separate Humanizer skill](skills/humanizer/SKILL.md).
+Core, the skill package and Master all include 26 checks adapted from [blader/humanizer](https://github.com/blader/humanizer). They apply silently to prose within the requested scope. The default output is usable copy. For the original multi-stage editing review, explicitly invoke the [separate Humanizer skill](skills/humanizer/SKILL.md).
 
 ## Scope and evidence
 
