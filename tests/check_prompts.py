@@ -62,3 +62,10 @@ for name in ('plugin.json','.claude-plugin/plugin.json','.codex-plugin/plugin.js
     assert 'version' not in json.loads(read(root / name))
 assert 'version' not in json.loads(read(root / '.claude-plugin/marketplace.json'))['plugins'][0]
 print("Website prompts, file map, public read-only operations, ZIP and manifests passed.")
+
+with ZipFile(root / 'downloads/human-os-site.zip') as archive:
+    assert 'index.html' in archive.namelist() and archive.testzip() is None
+    for name in archive.namelist():
+        assert Path(name).name == name
+        assert archive.read(name) == (site / name).read_bytes(), name
+print("Cloudflare site ZIP passed.")

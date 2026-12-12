@@ -17,3 +17,17 @@ with ZipFile(site / 'human-os-skill.zip', 'w') as archive:
             member = ZipInfo(path.relative_to(root / 'skills').as_posix())
             member.external_attr = 0o100644 << 16
             archive.writestr(member, path.read_bytes(), compress_type=ZIP_DEFLATED)
+
+# Keep the public download independent of a running preview. Only publish site assets.
+downloads = root / 'downloads'
+downloads.mkdir(exist_ok=True)
+files = (
+    'index.html', 'app.js', 'style.css', 'type.css', 'prompts.js', 'install.txt',
+    'faces.webp', 'mark.svg', 'poster.jpg', 'human-os.mp4', 'en.vtt',
+    'human-os-skill.zip', 'llms.txt', 'openapi.json',
+)
+with ZipFile(downloads / 'human-os-site.zip', 'w') as archive:
+    for name in files:
+        member = ZipInfo(name)
+        member.external_attr = 0o100644 << 16
+        archive.writestr(member, (site / name).read_bytes(), compress_type=ZIP_DEFLATED)
