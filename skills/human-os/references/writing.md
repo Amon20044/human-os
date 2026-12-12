@@ -18,7 +18,7 @@ Read the entire passage before changing any sentence. Check for a staged opening
 
 Replace promotional language with a visible action when supported. "Our platform empowers seamless collaboration" could become "Two editors can work on the same draft" only if that feature is established. Otherwise ask what collaborators can actually do or omit the claim. Attribute opinions. Keep useful domain vocabulary. A precise technical sentence can sound more natural than its oversimplification.
 
-Read the result aloud. Break a run-on where the thought turns. Combine tiny sentences when they sound staged. Let emphasis emerge from sequence. Preserve deliberate repetition, dialect and fragments that carry voice. Keep tables for comparisons and headings for navigation. Use plain punctuation. Never copy semicolons, em dashes, en dashes or decorative symbols from a writing sample into new sentences. Rephrase naturally. Protect verbatim passages and required syntax. Don't introduce mistakes to simulate humanity or promise to beat a detector.
+Read the result aloud. Break a run-on where the thought turns. Combine tiny sentences when they sound staged. Let emphasis emerge from sequence. Preserve deliberate repetition, dialect and fragments that carry voice. Keep tables for comparisons and headings for navigation. Use plain punctuation. Never copy semicolons, em dashes, en dashes or decorative symbols from a writing sample into new sentences. Rephrase naturally. Protect verbatim passages and required syntax. Don't introduce mistakes to simulate humanity or promise to beat a detector. Honor an explicit request for different punctuation.
 
 ## Common forms
 
@@ -37,3 +37,7 @@ Source: "We might open in June if the permit comes through. Honestly, I'm tired 
 Light edit: "We might open in June if we get the permit. Honestly, I'm tired of guessing."
 Public notice: "We hope to open in June, pending permit approval."
 Both preserve uncertainty. Only the requested change of audience justifies cutting the personal line.
+
+## Originality and restraint
+
+For creative work, try different perspectives, situations or mechanisms. Compare them against the audience and constraints before selecting. Changing adjectives on the same claim rarely creates a new idea. Never invent a customer story. A technical term can be the shortest accurate wording. Read a stock phrase in context before cutting it. Sometimes "I hear you" is a literal answer to a microphone check.

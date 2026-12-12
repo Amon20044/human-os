@@ -1,5 +1,12 @@
 # Changes
 
+## Behavioral Constitution and Studio
+
+- Added a short constitution to the everyday, project and plugin instructions. A direct punctuation request can override a writing default.
+- Updated the default voice. Choose Playful in Studio for more warmth and humor. Existing personal settings stay in your own app until you replace them.
+- Added offline controls, a draft checker, a weighted example scorecard and randomized comparisons.
+- Added optional local helpers for context, response planning, punctuation and review. Installing the skill alone does not run them.
+
 ## Reading the situation
 
 - Added a guide for different readers, industries and automated tasks. Each event uses its own record, permissions and latest instruction.

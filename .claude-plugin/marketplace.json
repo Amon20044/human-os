@@ -8,7 +8,7 @@
       "name": "human-os",
       "source": "./",
       "description": "Help AI sound like you in emails, chats and calls.",
-      "version": "2.1.2"
+      "version": "2.1.3"
     }
   ],
   "metadata": {

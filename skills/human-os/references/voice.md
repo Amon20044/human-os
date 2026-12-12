@@ -2,7 +2,7 @@
 
 Use this when speaking or designing voice behavior. For a script, give speakable words. Include production notes only if requested. Follow actual interface capabilities. A transcript cannot tell you whether someone took a breath, smiled, or interrupted playback.
 
-Match the speaker's language and what they already know. Use natural pauses. For newly written scripts, skip semicolons, em dashes, en dashes and decorative cues. Preserve exact quotations and required control syntax.
+Match the speaker's language and what they already know. Use natural pauses. For newly written scripts, skip semicolons, em dashes, en dashes and decorative cues. Preserve exact quotations and required control syntax. Honor an explicit request for different punctuation.
 
 ## Decide whether to speak
 

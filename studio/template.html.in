@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Human OS | Studio</title>
+<style>/* STYLES */</style>
+</head>
+<body>
+<header><div class="container bar">
+  <div class="brand"><!-- MARK -->Human OS <span>Studio</span></div>
+  <a href="https://github.com/Amon20044/human-os" target="_blank" rel="noopener">GitHub <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 12L12 2H3M12 2V11"/></svg></a>
+</div>
+<nav class="container" aria-label="Studio tools"></nav></header>
+<main class="container">
+<section id="profile">
+ <h1>How should AI <i>sound?</i></h1>
+ <p class="intro">Pick a starting point. Adjust the details, then copy the instructions into your usual AI chat.</p>
+ <div class="grid">
+  <aside>
+   <div class="face"><!-- MARK --></div>
+   <div class="small">Your starting point</div>
+   <select id="preset" aria-label="Personality preset"></select>
+   <p id="summary"></p>
+   <button id="instructions" class="primary">Copy instructions</button>
+   <div class="row"><button id="json">Copy profile JSON</button><button id="reset">Reset</button></div>
+   <p class="note">These settings guide style. They never change the facts or grant permission to act.</p>
+  </aside>
+  <article>
+   <div class="head"><h2>Personality</h2><span class="small">0 to 100</span></div>
+   <div class="sliders" id="traits"></div>
+   <h3>Allow in everyday replies</h3>
+   <div class="toggles" id="options"></div>
+  </article>
+ </div>
+</section>
+<section id="examples" hidden>
+ <h1>Same question, <i>different reader.</i></h1>
+ <p class="intro">Change the audience or depth to see a written example. No model calls are involved.</p>
+ <div class="grid">
+  <aside id="modes">
+   <label>Conversation<select id="mode"><option>Casual</option><option>Professional</option><option>Teaching</option></select></label>
+   <label>Familiarity<select id="experience"><option>Beginner</option><option selected>Intermediate</option><option>Expert</option></select></label>
+   <label>Detail<select id="depth"><option>Brief</option><option selected>Balanced</option><option>Detailed</option></select></label>
+   <button class="primary" id="modeCopy">Copy these instructions</button>
+  </aside>
+  <article><div class="small">User</div><h2>Explain Redis caching.</h2><div id="reply" aria-live="polite"></div>
+   <div class="small">What changed</div><p id="why"></p></article>
+ </div>
+</section>
+<section id="proof" hidden>
+ <h1>Check the <i>wording.</i></h1>
+ <p class="intro">Paste a draft. The checker uses your punctuation settings and leaves the original untouched.</p>
+ <div class="grid wide">
+  <article><div class="head"><h2>Your draft</h2><button id="sample">Load example</button></div>
+   <textarea id="draft" aria-label="Draft to check" placeholder="Paste your text here" maxlength="30000"></textarea>
+   <div class="row"><button id="clear">Clear</button><button id="draftcopy">Copy draft</button></div>
+   <p class="note">Common quotes, code, formulas and URLs are skipped automatically. Check the highlighted locations before editing. For exact source boundaries use the developer tools in the repo.</p>
+  </article>
+  <article><div class="head"><h2>What to check</h2><span id="counts" class="small" aria-live="polite"></span></div>
+   <div id="findings"></div>
+  </article>
+ </div>
+</section>
+<section id="score" hidden>
+ <h1>Rate a <i>reply.</i></h1>
+ <p class="intro">Use your own judgment for each rating. The starting numbers are an example, not a measured result.</p>
+ <div class="grid">
+  <aside>
+   <div class="small" id="scoreType">Example ratings</div>
+   <div id="dial"><div><strong id="total"></strong><span>out of 100</span></div></div>
+   <p>Each rating contributes its share of the total. Flag any failure of truth, privacy or permission separately, even with a high score.</p>
+   <button class="primary" id="scorecopy">Copy evaluation results</button>
+   <div class="row"><button id="exampleReset">Reset example</button><button id="zero">Clear ratings</button></div>
+  </aside>
+  <article id="grades"></article>
+ </div>
+</section>
+<section id="compare" hidden>
+ <h1>Which reply <i>works better?</i></h1>
+ <p class="intro">Choose before the example preference is revealed. The order is randomized. Each case is fictional.</p>
+ <article>
+  <div class="head"><span class="small" id="caseNumber"></span><button id="next">Next pair</button></div>
+  <p id="history"></p><h2 id="question"></h2>
+  <div id="choices"></div>
+  <div class="row"><button id="tie">About the same</button><button id="voteCopy">Copy my ratings</button></div>
+  <p id="feedback" role="status"></p>
+ </article>
+</section>
+</main>
+<footer class="container">Works offline. Your text and choices stay in this tab. Reload to start over.</footer>
+<div id="mobileAction" hidden><span></span><button></button></div>
+<div id="toast" role="status"></div>
+<dialog id="fallback"><h2>Copy the selected text</h2><textarea id="manual" readonly aria-label="Text to copy"></textarea><form method="dialog"><button>Close</button></form></dialog>
+<script>/* BUNDLE */</script>
+</body></html>

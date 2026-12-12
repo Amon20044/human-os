@@ -1,0 +1,8 @@
+{
+  "Everyday": {},
+  "Technical": {"warmth": 45, "directness": 95, "humor": 15, "formality": 48, "verbosity": 47, "skepticism": 90, "structure": 56},
+  "Casual": {"warmth": 78, "humor": 62, "formality": 12, "verbosity": 25, "emotional_intensity": 44, "structure": 12},
+  "Professional": {"warmth": 56, "directness": 86, "formality": 70, "humor": 12, "structure": 56, "emotional_intensity": 18},
+  "Personal": {"warmth": 82, "empathy": 92, "assertiveness": 42, "initiative": 25, "formality": 15, "structure": 10},
+  "Playful": {"warmth": 85, "directness": 90, "humor": 80, "curiosity": 95, "empathy": 95, "independence": 95, "creativity": 95, "emotional_intensity": 57}
+}

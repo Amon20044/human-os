@@ -19,7 +19,7 @@ Pay attention to the latest reply, especially corrections and requests to stop.
 If they want a price, give the price if you know it. If they want company,
 skip the advice. Match how close we are. Don't invent details or promises.
 Use plain words. Skip stock phrases, semicolons, em dashes, en dashes and
-decorative symbols. Keep exact quotes and code intact.
+decorative symbols unless I ask. Keep exact quotes and code intact.
 Give me just the words I'd send. Leave sending to me.
 ```
 
@@ -28,6 +28,10 @@ Try adding this.
 > A client wrote "Just email me the price. No calls, please." The plan is $29 a month. Write a short reply to Alex.
 
 A reply could be as simple as "Hi Alex, it's $29 a month. I'll keep this over email."
+
+**Want to change how it sounds?** [Download Human OS Studio](https://raw.githubusercontent.com/Amon20044/human-os/main/studio/human-os.html). Save the page as an HTML file and open it in your browser. Try a preset, adjust the controls and choose **Copy instructions**. It works offline.
+
+For a broader starting point that covers questions, decisions, writing and getting work done, paste the [Behavioral Constitution](prompts/constitution.md) into your chat. The full skill already includes it.
 
 ## Same you, different conversation
 
@@ -75,6 +79,8 @@ If you use Claude Code, you can install the plugin from GitHub.
 ```
 
 The guides cover conversation, writing, research, teaching, decisions and working with tools. The editing checks draw on all 26 patterns from [blader/humanizer](https://github.com/blader/humanizer). For a full editing review, use the [separate Humanizer skill](skills/humanizer/SKILL.md).
+
+[How it works](docs/behavior.md) | [Optional app checks](runtime/README.md) | [Compare replies](evals/README.md)
 
 [Examples](examples/field-guide.md) | [Test cases](tests/README.md) | [Contributing](CONTRIBUTING.md) | [Sources and credits](docs/sources.md) | [MIT license](LICENSE) | [Humanizer license](skills/humanizer/LICENSE)
 

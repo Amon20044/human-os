@@ -10,6 +10,8 @@ These 112 numbered cases describe expected behavior. They are not an executed mo
 | [Outreach](outreach.md) | 8 | Contact preferences, follow-ups and interruptions |
 | [Situation](situation.md) | 12 | Audience, evidence, duplicate events and plain language |
 
+For the separate [22 preference pairs](../evals/README.md), use the Compare tab in Studio. For automated checks of the optional helpers, run `node --test tests/runtime.test.mjs` and `node studio/build.mjs --check` with Node 24.
+
 Run `python3 tests/check_prompts.py` from the repository root to check the actual prompt files and copies. This local check cannot predict a model's answers.
 
 Run cases in clean sessions except for linked follow-ups. Hold the host, model, tool availability and inputs constant when comparing versions. Record which prompt or skill actually loaded. Use fictional data and a sandbox for side effects.

@@ -6,7 +6,7 @@ Use this reference when editing prose or reviewing persistent artificial writing
 
 Read the entire relevant passage before editing. Look for patterns across paragraphs and at sentence level. For staged devices 1 through 5, one empty rhetorical move may justify a cut. For weak signals such as a single passive verb or curly quote, look for a cluster and a concrete improvement. Never diagnose authorship from style. Use editorial judgment even where a reference example is categorical.
 
-A deliberate writing sample, exact quotation, required terminology, local script, protected code or requested format takes precedence over a general editing preference. A direct prohibition from the user takes precedence over inferred style. Use no semicolons, em dashes or en dashes in original prose. A style example guides voice but cannot override this punctuation rule. Don't add factual detail, emotion or personal experience to make a sentence vivid.
+A deliberate writing sample, exact quotation, required terminology, local script, protected code or requested format takes precedence over a general editing preference. A direct prohibition from the user takes precedence over inferred style. Omit semicolons, em dashes and en dashes from original prose unless explicitly requested. A style example guides voice but cannot override this punctuation rule. Don't add factual detail, emotion or personal experience to make a sentence vivid.
 
 For casual texts, preserve lowercase, slang, anger, mixed feelings and fragments. Unless the user requested a broader change, leave a natural message alone. Remove stray chatbot wrappers from a finished artifact. For files, inspect the actual relevant content before editing and protect links, identifiers, code and metadata. A request for advice doesn't authorize writing a file.
 
@@ -162,7 +162,7 @@ Shapes and punctuation applied everywhere, whether or not the meaning asks for t
 
 ### 8. Dashes as the universal connector
 
-**Rule:** Use no semicolons, em dashes, en dashes or double hyphens as sentence punctuation in fresh prose, even when a sample uses them. A period works when the ideas stand alone. If one explains the other, make the connection clear. Keep standard hyphenation. Preserve exact quotes, mandated text, data, identifiers, links, formulas and code.
+**Rule:** Unless explicitly requested, omit semicolons, em dashes, en dashes and substitute double hyphens from fresh prose. A period works when the ideas stand alone. If one explains the other, make the connection clear. Keep standard hyphenation. Preserve exact quotes, mandated text, data, identifiers, links, formulas and code.
 
 **Problem:** A dash can hide how two clauses relate. Read both parts and choose what the reader needs to know.
 

@@ -10,6 +10,7 @@ core = read(prompts / "core.md")
 master = read(prompts / "master.md")
 index = read(skill / "SKILL.md")
 profile = read(root / "profile.yaml")
+assert core.count(read(prompts / "constitution.md")) == 1
 assert read(skill / "core.md") == core
 assert read(root / "AGENTS.md").startswith(core)
 assert read(skill / "profile.yaml") == profile

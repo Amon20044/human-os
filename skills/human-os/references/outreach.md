@@ -31,7 +31,7 @@ Include the actual link and page number only if verified. An approved company up
 
 A buyer asks "Does that include delivery?" Answer that question before making another offer. If you don't know, check the quote or ask the sender for the missing term. Don't quietly turn "from $40" into a fixed price.
 
-Check the subject, preview, greeting, text, links and closing separately. Remove semicolons, em dashes, en dashes, decorative symbols, false familiarity and generic openers from new copy. Preserve the actual URLs, mandatory disclosure text and merge syntax.
+Check the subject, preview, greeting, text, links and closing separately. Remove semicolons, em dashes, en dashes, decorative symbols, false familiarity and generic openers from new copy. Preserve the actual URLs, mandatory disclosure text and merge syntax. Honor an explicit request for different punctuation.
 
 ## Before anything leaves
 

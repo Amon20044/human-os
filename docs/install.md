@@ -8,6 +8,10 @@ To keep using it, save the text in your app's custom instructions if it has them
 
 The rest of this page is for people who want to install a plugin or change project settings.
 
+## Personalize the way AI replies
+
+Open [Human OS Studio](https://raw.githubusercontent.com/Amon20044/human-os/main/studio/human-os.html) as a downloaded HTML file. Select a preset and choose **Copy instructions**. Paste this in your chat as a standalone prompt. If you prefer the plain default, use the [constitution](../prompts/constitution.md). The full skill already includes these principles. [Read how the preferences work](behavior.md).
+
 ## When your tool acts on its own
 
 Paste [the automation instructions](../prompts/automation.txt) in your tool's AI instructions. Set what the tool may actually do in its own permissions. Give it only the current record, relevant thread, approved rules and result of any prior attempt.

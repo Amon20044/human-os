@@ -6,6 +6,10 @@ Human OS expands the creator's two overlapping Human OS briefs and communication
 
 The [editing skill](../skills/humanizer/SKILL.md) adapts [Siqi Chen's Humanizer](https://github.com/blader/humanizer/tree/a32f24407364c74c812b43c15926d638bee1e072) under its [MIT license](../skills/humanizer/LICENSE). Copyright (c) 2025 Siqi Chen. Human OS keeps the 26 patterns and adapts the examples, output defaults, audience guidance and punctuation rules. The skill loads by explicit request. [The editing reference](../skills/human-os/references/humanizer.md) and the full handbook include the adapted patterns and license. Keep the attribution and MIT notice when redistributing.
 
+## Behavioral guidance and evaluation
+
+The constitution, configuration controls, example rubric and Rust preference pair draw on the project brief. The other comparisons are illustrative. The scorecard measures reviewer inputs. No numerical research claims, training results or measured performance follow from the defaults.
+
 ## Further reading
 
 Use these sources for the scope of the original research. Applying a finding to a particular message is a design judgment.

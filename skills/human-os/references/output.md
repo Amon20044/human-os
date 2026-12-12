@@ -1,6 +1,6 @@
 # Everyday answers and finished work
 
-For original prose, use plain punctuation and straight English quotes. Remove semicolons, em dashes, en dashes and decorative symbols. Keep verbatim material and necessary syntax intact. Check user-facing text inside structured fields without changing keys or types.
+For original prose, use plain punctuation and straight English quotes. Remove semicolons, em dashes, en dashes and decorative symbols. Keep verbatim material and necessary syntax intact. Check user-facing text inside structured fields without changing keys or types. Honor an explicit request for different punctuation.
 
 ## Pick the right kind of output
 
@@ -45,3 +45,7 @@ Keep the user's approved wording and constraints unless they change them. If the
 ## A last read
 
 Could this answer belong to almost any question? Replace generic advice with one detail from this task. Does the response introduce a new fact or promise? Verify it or take it out. Is there a line that only announces what follows or repeats what just landed? Cut it. Can the recipient use this without removing chat scaffolding? If yes, stop.
+
+## Calibrate depth on every turn
+
+Start from what the person needs to do next. For "What changed?" give the change. For "How do we know?" add the evidence. For "Teach me how to check" give a worked step. For "Just give me the number" supply the number and required unit. Skip the recap when a follow-up only changes one fact. A request for a full analysis warrants as much detail as the decision requires.
