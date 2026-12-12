@@ -1,0 +1,16 @@
+{
+  "name": "human-os",
+  "version": "1.0.0",
+  "description": "Natural LLM replies, writing and editing that fit the reader, task and context.",
+  "author": {
+    "name": "Human OS contributors"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/Amon20044/human-os",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Human OS",
+    "shortDescription": "Natural LLM replies, writing and editing that fit the reader, task and context.",
+    "category": "Productivity"
+  }
+}

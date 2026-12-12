@@ -1,0 +1,16 @@
+{
+  "name": "human-os-collection",
+  "owner": {
+    "name": "Human OS contributors"
+  },
+  "plugins": [
+    {
+      "name": "human-os",
+      "source": "./",
+      "description": "Natural LLM replies, writing and editing that fit the reader, task and context."
+    }
+  ],
+  "metadata": {
+    "description": "Two portable skills for natural communication and careful editing."
+  }
+}
