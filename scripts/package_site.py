@@ -6,7 +6,7 @@ import json
 root = Path(__file__).resolve().parents[1]
 site = root / 'site'
 site.mkdir(exist_ok=True)
-for name in ['llms.txt', 'openapi.json', 'assets/mark.svg', 'prompts/install.txt']:
+for name in ['llms.txt', 'openapi.json', 'assets/mark.svg', 'prompts/install.txt', 'prompts/quick.txt']:
     (site / Path(name).name).write_bytes((root / name).read_bytes())
 prompts = {k: (root / 'prompts' / (k + '.txt')).read_text(encoding='utf8').strip()
            for k in ('install', 'quick')}
@@ -22,6 +22,8 @@ with ZipFile(site / 'human-os-skill.zip', 'w') as archive:
 downloads = root / 'downloads'
 downloads.mkdir(exist_ok=True)
 files = (
+    '_headers', 'index.md', 'quick.txt', 'robots.txt', 'sitemap.xml', 'transcript.txt',
+    'icon.png', 'share.jpg', 'sans-bold.woff2', 'sans.woff2', 'serif-italic.woff2', 'serif.woff2',
     'index.html', 'app.js', 'style.css', 'type.css', 'prompts.js', 'install.txt',
     'faces.webp', 'mark.svg', 'poster.jpg', 'human-os.mp4', 'en.vtt',
     'human-os-skill.zip', 'llms.txt', 'openapi.json',

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://human-os.heyamon.com/sitemap.xml

@@ -1,0 +1,22 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'
+  X-Frame-Options: DENY
+/
+  Link: <https://human-os.heyamon.com/>; rel="canonical"
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/*.woff2
+  Cache-Control: public, max-age=2592000
+/*.webp
+  Cache-Control: public, max-age=86400
+/*.jpg
+  Cache-Control: public, max-age=86400
+/human-os.mp4
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/human-os-skill.zip
+  Content-Disposition: attachment; filename="human-os-skill.zip"
+/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://human-os.heyamon.com/>; rel="canonical"

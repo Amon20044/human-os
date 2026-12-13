@@ -4,13 +4,14 @@ const options = {
   ...window.humanOS,
   claude: "/plugin marketplace add Amon20044/human-os\n/plugin install human-os@human-os-collection",
   codex: "codex plugin marketplace add Amon20044/human-os\ncodex plugin add human-os@human-os-collection",
+  advice: "I'm thinking of building a paid app that plans a week's meals. Before I spend a month on it, what should I find out?",
   email: 'Alex wrote "Just email me the price. No calls, please." The plan is $29 a month. Write the reply in two lines. Leave out the sales pitch.',
   voice: 'Help my appointment assistant handle interruptions. If someone says "Wait, I meant Friday", stop speaking, listen for the rest and check Friday before offering a time. Give me instructions I can paste into my voice app.',
   design: 'Write a design prompt for a bakery pickup screen. I want to see if my order is ready while walking to the shop. Tell me what to show first, what to put on the button and what to say if the status is unavailable.',
   agent: 'Improve this instruction for my support assistant. "Be helpful and empathetic." Customers keep getting asked for the same details twice. Give me a prompt I can paste into my agent.'
 }
 const info = {
-  install: ["Copy install prompt", $("#setup .detail").textContent],
+  install: ["Copy prompt", $("#setup .detail").textContent],
   quick: ["Copy short prompt","Paste this into custom instructions, or put it above your request in a new chat. Your app controls what carries over."],
   claude:["Copy commands","In Claude Code, enter each line separately. Start a new session and try /human-os:human-os with your request."],
   codex:["Copy commands","Run these commands in a terminal with the Codex CLI. Start a new session and type $human-os before your request."]
@@ -20,6 +21,7 @@ function openPanel(id) {
   const dialog = document.getElementById(id)
   dialog.showModal()
   if(id === 'screen') {
+    if(!player.poster)player.poster=player.dataset.poster
     if (player.ended) player.currentTime = 0
     player.play().catch(()=>{})
   }
@@ -47,6 +49,7 @@ roles.forEach((b,i)=>b.onclick=()=>{
 function select(b){
   const dialog=b.closest('dialog'), id=b.dataset.choice
   dialog.querySelectorAll('[data-choice]').forEach(k=>k.setAttribute('aria-pressed',String(k===b)))
+  if (dialog.id === 'library') $('#comparison').hidden = id !== 'advice'
   dialog.querySelector('textarea').value=options[id]
   const copy=dialog.querySelector('[data-copy]')
   copy.dataset.copy=id
@@ -79,3 +82,6 @@ all('[data-copy]').forEach(b=>b.onclick=async()=>{
     box.select()
   }
 })
+
+if(location.hash==='#film') openPanel('screen')
+if(location.hash==='#install') openPanel('setup')

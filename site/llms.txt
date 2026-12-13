@@ -1,6 +1,13 @@
 # Human OS
 
-> A plugin and a skill for improving AI replies and instructions. Use the smallest relevant file. The user decides what the app can remember or do.
+> Make your AI feel more human. Human OS is a free, open-source set of instructions for writing, decisions and conversations. Use the smallest relevant file. The user decides what the app can remember or do.
+
+## Website
+
+- [Human OS](https://human-os.heyamon.com/) for the interactive example
+- [Setup and common questions](https://human-os.heyamon.com/index.md) for a concise overview
+- [Skill ZIP](https://human-os.heyamon.com/human-os-skill.zip) for apps with skill uploads
+- [Film transcript](https://human-os.heyamon.com/transcript.txt) for the example about Sam
 
 ## Start here
 

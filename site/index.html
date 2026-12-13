@@ -3,13 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Human OS | Help AI sound like you</title>
-<meta name="description" content="Give your AI a feel for who you're talking to. A free skill and plugin for writing, conversation and better prompts.">
+<title>Human OS | Make your AI feel more human.</title>
+<meta name="description" content="Get replies that sound like you, a straight answer when you're in a hurry and a second opinion when it matters. Paste Human OS into ChatGPT or your usual AI chat.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <meta name="theme-color" content="#f8f6ef">
-<meta property="og:title" content="Human OS | Help AI sound like you">
-<meta property="og:description" content="Your friend just texted you bad news. Would you send interview tips?">
-<meta property="og:image" content="https://raw.githubusercontent.com/Amon20044/human-os/main/site/poster.jpg">
-<link rel="icon" href="mark.svg">
+<link rel="canonical" href="https://human-os.heyamon.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Human OS">
+<meta property="og:url" content="https://human-os.heyamon.com/">
+<meta property="og:title" content="Human OS | Make your AI feel more human.">
+<meta property="og:description" content="Get replies that sound like you, a straight answer when you're in a hurry and a second opinion when it matters. Paste Human OS into ChatGPT or your usual AI chat.">
+<meta property="og:image" content="https://human-os.heyamon.com/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Human OS shows how a best friend might reply to Sam's news about a job.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Human OS | Make your AI feel more human.">
+<meta name="twitter:description" content="Get replies that sound like you, a straight answer when you're in a hurry and a second opinion when it matters. Paste Human OS into ChatGPT or your usual AI chat.">
+<meta name="twitter:image" content="https://human-os.heyamon.com/share.jpg">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="alternate" type="text/markdown" href="https://human-os.heyamon.com/index.md" title="Human OS in plain text">
+<link rel="alternate" type="text/plain" href="https://human-os.heyamon.com/llms.txt" title="Human OS guides">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="serif.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="serif-italic.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="sans.woff2">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://human-os.heyamon.com/#website","url":"https://human-os.heyamon.com/","name":"Human OS","inLanguage":"en"},{"@type":"WebPage","@id":"https://human-os.heyamon.com/#page","url":"https://human-os.heyamon.com/","name":"Human OS | Make your AI feel more human.","description":"Get replies that sound like you, a straight answer when you're in a hurry and a second opinion when it matters. Paste Human OS into ChatGPT or your usual AI chat.","inLanguage":"en","isPartOf":{"@id":"https://human-os.heyamon.com/#website"},"mainEntity":{"@id":"https://human-os.heyamon.com/#skill"},"video":{"@id":"https://human-os.heyamon.com/#film"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://human-os.heyamon.com/share.jpg","width":1200,"height":630}},{"@type":"SoftwareApplication","@id":"https://human-os.heyamon.com/#skill","url":"https://human-os.heyamon.com/","name":"Human OS","applicationCategory":"ProductivityApplication","applicationSubCategory":"AI writing assistant plugin","description":"Get replies that sound like you, a straight answer when you're in a hurry and a second opinion when it matters. Paste Human OS into ChatGPT or your usual AI chat.","operatingSystem":"Cross-platform","softwareRequirements":"A compatible AI chat app or skill host such as Claude Code or Codex","license":"https://github.com/Amon20044/human-os/blob/main/LICENSE","sameAs":"https://github.com/Amon20044/human-os","image":"https://human-os.heyamon.com/icon.png","downloadUrl":"https://human-os.heyamon.com/human-os-skill.zip","installUrl":"https://human-os.heyamon.com/install.txt","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","url":"https://human-os.heyamon.com/"}},{"@type":"VideoObject","@id":"https://human-os.heyamon.com/#film","name":"Human OS | The reply","description":"See how to reply to the same text as a best friend and as a mentor.","thumbnailUrl":"https://human-os.heyamon.com/poster.jpg","contentUrl":"https://human-os.heyamon.com/human-os.mp4","duration":"PT28S","uploadDate":"2026-12-12","inLanguage":"en","transcript":"Human OS | The reply\n\nYour best friend just texted you this.\n\nSam's text\n\"I didn't get the job.\"\n\nAnd here's what AI wants you to send.\n\nSuggested draft\n\"Here are five tips for your next interview.\"\n\nInterview tips? Right now?\n\nPaste Human OS into your AI. Show it how you usually text.\n\nExample\n\"rough day? want me to bring dinner?\"\n\nTell it Sam's your best friend.\n\n\"Oh, Sam. Want me to come over?\"\n\nWhat if you're Sam's mentor?\n\n\"I'm sorry, Sam. Want to talk through the interview?\"\n\nTry Human OS with your next reply.","about":{"@id":"https://human-os.heyamon.com/#skill"}}]}</script>
 <link rel="stylesheet" href="type.css">
 <link rel="stylesheet" href="style.css">
 <script defer src="prompts.js"></script>
@@ -33,16 +52,16 @@
 </header>
 <main>
   <section class="pitch">
-    <h1>Help AI sound<br><i>like you.<svg aria-hidden="true" viewBox="0 0 366 36"><path d="M7 28C97 7 225 -2 361 16Q266 10 192 28"/></svg></i></h1>
-    <p>Human OS helps your AI pick up your style and write for the person on the other end.</p>
+    <h1>Make your AI <br>feel <i>more human.<svg aria-hidden="true" viewBox="0 0 366 36"><path d="M7 28C97 7 225 -2 361 16Q266 10 192 28"/></svg></i></h1>
+    <p>Get a reply you'd actually send, a short answer when you're in a hurry, or an honest second opinion.</p>
     <div class="actions">
-      <button class="primary" data-copy="install"><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy install prompt</span></button>
+      <button class="primary" data-copy="install"><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy prompt</span></button>
       <button id="watch" data-open="screen"><b><svg aria-hidden="true"><use href="#play"/></svg></b>Watch film <small>0:28</small></button>
     </div>
-    <div class="hint" id="hint">Paste it into your AI chat. <button data-open="setup">See other options</button></div>
+    <div class="hint" id="hint">Paste it into ChatGPT or your usual AI chat. <button data-open="setup">More options</button></div>
   </section>
   <section class="demo" aria-label="See how the reply changes with the relationship">
-    <div class="float"><img src="faces.webp" alt="" width="438" height="420"></div>
+    <div class="float"><img src="faces.webp" fetchpriority="high" alt="" width="438" height="420"></div>
     <div class="thread">
       <div class="from">Sam</div>
       <div class="message">I didn't get the job.</div>
@@ -56,15 +75,15 @@
     </div>
   </section>
 </main>
-<footer><span>Free AI skill &amp; plugin</span><a href="human-os-skill.zip" download>Download skill <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M6 10l6 6 6-6M3 17v4h18v-4"/></svg></a></footer>
+<footer><span>Free and open source</span><a href="human-os-skill.zip" download>Download skill <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12M6 10l6 6 6-6M3 17v4h18v-4"/></svg></a></footer>
 </div>
-<dialog id="screen" aria-label="Human OS film">
+<dialog id="screen" aria-label="Human OS launch film">
   <button class="exit" aria-label="Close film"><svg><use href="#close"/></svg></button>
-  <video controls playsinline preload="none" poster="poster.jpg" width="1920" height="1080" src="human-os.mp4">
+  <video controls playsinline preload="none" data-poster="poster.jpg" width="1920" height="1080" src="human-os.mp4" aria-label="Human OS | The reply">
     <track kind="captions" label="English" src="en.vtt" srclang="en">
-    <a href="human-os.mp4">Download film</a>
+    <a href="human-os.mp4">Human OS | The reply</a>
   </video>
-  <div class="filmbar"><a href="human-os.mp4" download>Save film</a><button class="primary" data-copy="install"><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy install prompt</span></button></div>
+  <div class="filmbar"><div class="filmLinks"><a href="human-os.mp4" download="Human OS - The reply.mp4">Save film</a><a href="transcript.txt" target="_blank" rel="noopener">Transcript</a></div><button class="primary" data-copy="install"><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy prompt</span></button></div>
 </dialog>
 <dialog id="setup" aria-labelledby="setup-title">
   <button class="exit" aria-label="Close instructions"><svg><use href="#close"/></svg></button>
@@ -72,19 +91,27 @@
   <div class="tabs" role="group" aria-label="Choose an app">
     <button data-choice="install" aria-pressed="true">Any chat</button><button data-choice="quick" aria-pressed="false">Short prompt</button><button data-choice="claude" aria-pressed="false">Claude Code</button><button data-choice="codex" aria-pressed="false">Codex</button>
   </div>
-  <p class="detail">Paste this into a chat. If your app can't read links, use the short prompt. Future chats need memory or saved instructions.</p>
+  <p class="detail">Copy the prompt and paste it into a new chat. Then ask for help as usual. If your AI can't open links, choose Short prompt.</p>
   <textarea readonly aria-label="Installation text" spellcheck="false"></textarea>
-  <div class="foot"><button class="primary" data-copy="install"><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy install prompt</span></button><a href="human-os-skill.zip" download>Download skill ZIP</a></div>
+  <div class="foot"><button class="primary" data-copy="install"><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy prompt</span></button><a href="human-os-skill.zip" download>Download skill ZIP</a></div>
+  <p class="readme"><a href="index.md" target="_blank" rel="noopener">Read the setup guide</a> <a href="install.txt" target="_blank" rel="noopener">Open prompt as text</a></p>
 </dialog>
 <dialog id="library" aria-labelledby="library-title">
   <button class="exit" aria-label="Close examples"><svg><use href="#close"/></svg></button>
-  <h2 id="library-title">Try it on your work</h2>
-  <p>After setup, paste an example into your chat. Change the details to fit.</p>
+  <h2 id="library-title">Try it in your next chat</h2>
+  <p>Pick an example and make it yours. Paste it into the same chat as Human OS.</p>
   <div class="tabs" role="group" aria-label="Example tasks">
-    <button data-choice="email" aria-pressed="true">Email</button><button data-choice="voice" aria-pressed="false">Voice</button><button data-choice="design" aria-pressed="false">Design</button><button data-choice="agent" aria-pressed="false">AI prompts</button>
+    <button data-choice="advice" aria-pressed="true">Advice</button><button data-choice="email" aria-pressed="false">Email</button><button data-choice="voice" aria-pressed="false">Voice</button><button data-choice="design" aria-pressed="false">Design</button><button data-choice="agent" aria-pressed="false">AI prompts</button>
+  </div>
+  <div id="comparison">
+    <p>Before</p>
+    <div>That's an incredible startup idea!</div>
+    <p>With Human OS</p>
+    <div>What do people use now, and what would make them pay to switch?</div>
+    <small>Illustrative replies</small>
   </div>
   <textarea readonly aria-label="Example text" spellcheck="false"></textarea>
-  <div class="foot"><button class="primary" data-copy="email"><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy example</span></button><button id="how">How to install</button></div>
+  <div class="foot"><button class="primary" data-copy="advice"><svg aria-hidden="true"><use href="#copy"/></svg><span>Copy example</span></button><button id="how">How to install</button></div>
 </dialog>
 <dialog id="manual" aria-label="Copy text manually">
   <button class="exit" aria-label="Close"><svg><use href="#close"/></svg></button><h2>Copy this text</h2>
@@ -92,6 +119,6 @@
   <textarea readonly aria-label="Selected text" spellcheck="false"></textarea>
 </dialog>
 <div id="status" role="status" aria-atomic="true"></div>
-<noscript><a href="install.txt">Read install prompt</a> · <a href="human-os.mp4">Watch the film</a></noscript>
+<noscript><a href="install.txt">Read install prompt</a> · <a href="index.md">Setup guide</a> · <a href="human-os.mp4">Human OS | The reply</a></noscript>
 </body>
 </html>

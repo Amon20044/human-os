@@ -19,9 +19,9 @@ nav button,.git{font-weight:460}
 nav button:hover,.hint button:hover,footer a:hover,.foot a:hover,.foot>button:not(.primary):hover{text-decoration:underline;text-underline-offset:5px}
 main{flex:1;display:grid;grid-template-columns:1.03fr 1fr;align-items:center;gap:3.5%;padding:clamp(14px,3svh,48px) 0 clamp(20px,4svh,60px)}
 h1,h2{font-family:IS,Georgia,serif;font-weight:400;letter-spacing:-.047em;line-height:.94}
-h1{font-size:clamp(68px,min(9.03vw,15.4svh),149px)}
+h1{font-size:clamp(68px,min(8vw,14svh),149px)}
 h1 i{position:relative}
-h1 svg{position:absolute;width:99%;height:auto;top:96%;left:1%;stroke:var(--red);stroke-width:6}
+h1 svg{position:absolute;width:99%;height:auto;top:82%;left:1%;stroke:var(--red);stroke-width:6}
 .pitch p{font-size:clamp(18px,1.59vw,26px);letter-spacing:-.029em;color:#3e4a4b;line-height:1.41;max-width:21em;margin:clamp(38px,4.3vw,76px) 0 clamp(28px,3vw,48px)}
 .actions{gap:clamp(15px,2vw,32px);font-size:clamp(15px,1.24vw,19px)}
 .primary{display:inline-flex;justify-content:center;gap:11px;border-radius:48px;padding:1.09em 1.46em;background:var(--ink);color:var(--paper);transition:transform .18s,background .18s}
@@ -83,7 +83,7 @@ main{display:flex;flex-direction:column;gap:34px;justify-content:center;padding:
 @media(max-width:560px){
 header{height:61px}.brand{font-size:28px}.brand span{height:34px;width:34px}.brand img{width:23px}nav{gap:14px;font-size:13px}nav button[data-open=setup]{display:none}.git{gap:4px;padding:6px 11px}
 main{padding:15px 0 18px;gap:22px}
-h1{font-size:min(16.6vw,8.6svh);line-height:.92}
+h1{font-size:min(15vw,8.5svh);line-height:.92}
 .pitch p{font-size:clamp(15px,4.1vw,19px);margin:26px auto 17px;line-height:1.32;max-width:21em;text-wrap:balance}
 .actions{font-size:clamp(13px,3.7vw,16px);gap:18px}.actions .primary{gap:7px;padding:14px 16px}
 #watch{gap:6px}.hint{font-size:12px;margin-top:10px}.demo{height:clamp(342px,44svh,430px);border-radius:28px}
@@ -97,7 +97,7 @@ dialog{padding:22px 18px}.exit{top:12px;right:12px}.foot,.filmbar{font-size:13px
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media(max-width:365px){.thread{width:88%;font-size:16px;top:38%}.reply{max-width:96%}.float{top:0;height:36%}}
 @media(min-width:561px) and (max-width:880px){
-  main{padding:14px 0;gap:22px}h1{font-size:min(11.5vw,8.3svh)}
+  main{padding:14px 0;gap:22px}h1{font-size:min(10.7vw,8.3svh)}
   .pitch p{font-size:17px;margin:30px auto 18px}.hint{margin-top:10px}
   .demo{height:clamp(380px,45svh,490px)}.thread{font-size:clamp(19px,2.1svh,23px);top:39%;width:80%}
   .float{height:38%;top:0}.picker{bottom:5%;font-size:15px}
@@ -108,3 +108,16 @@ dialog{padding:22px 18px}.exit{top:12px;right:12px}.foot,.filmbar{font-size:13px
 @media(max-width:560px) and (max-height:780px){header{height:55px}main{gap:15px;padding:10px 0 14px}.pitch p{margin:24px auto 14px}.hint{margin-top:7px}footer{height:38px}}
 @media(min-width:366px) and (max-width:560px){.thread{font-size:clamp(16px,min(4.85cqw,2.25svh),21px)}.reply{max-width:93%}}
 @media(min-width:881px){.thread{top:42%;font-size:clamp(18px,min(4.3cqw,2.94svh),32px)}}
+.readme{display:flex;gap:8px 24px;flex-wrap:wrap;margin-top:18px;font-size:14px}.readme a{text-decoration:underline;text-underline-offset:3px}
+.filmLinks{display:flex;flex-wrap:wrap;gap:6px 20px}.filmbar .primary{flex-shrink:0}@media(max-width:480px){.filmLinks{flex-direction:column}}
+#screen{width:min(1120px,94vw,138svh)}
+
+h1 { white-space: nowrap }
+.pitch p { text-wrap: pretty }
+#comparison { padding: 16px 20px; background: var(--ink); color: var(--paper); border-radius: 18px; margin-bottom: 16px }
+#comparison p { color: var(--lime); font-size: 14px; margin: 0 0 4px }
+#comparison p:first-child { color: var(--red) }
+#comparison div + p { margin-top: 12px }
+#comparison small { display: block; margin-top: 12px; color: #c5cfca }
+#library #comparison:not([hidden]) + textarea { height: 112px }
+@media(min-width:881px){.pitch p{margin-top:clamp(42px,4.6vw,80px)}}

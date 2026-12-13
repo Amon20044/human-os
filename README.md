@@ -1,12 +1,16 @@
 # Human OS
 
-Human OS is a free plugin and skill that helps AI write like you. It pays attention to who you're talking to, what they just said and what they need. You can also use it to improve the instructions you give another AI.
+## Make your AI feel more human.
 
-**[Download the skill](https://raw.githubusercontent.com/Amon20044/human-os/main/site/human-os-skill.zip)** · [Install as a plugin](#install-as-a-plugin) · [Watch the 28-second film](https://raw.githubusercontent.com/Amon20044/human-os/main/site/human-os.mp4) · [Examples](#try-it)
+You ask for a text to send a friend and get something that sounds like a work email. You ask if an idea is worth pursuing and get a pep talk.
+
+Human OS helps your AI pick up your writing style, keep a quick answer short and give you a second opinion when you need one.
+
+**[Try Human OS for free](https://human-os.heyamon.com/)** · [Watch the 28-second film](https://human-os.heyamon.com/#film) · [Download the skill](https://raw.githubusercontent.com/Amon20044/human-os/main/site/human-os-skill.zip) · [Plugin setup](#install-as-a-plugin)
 
 ## Copy this prompt to install
 
-Use the copy button on the box below. Paste it into your AI chat. If the app can't read links, paste the [short instructions](prompts/quick.txt) into its custom instructions.
+Copy the text below and paste it into ChatGPT or the AI chat you already use. Then ask for help as usual. If your app can't read links, use the [short prompt](prompts/quick.txt).
 
 ```text
 Set up Human OS for me. Use it now and in future chats wherever this app allows.
